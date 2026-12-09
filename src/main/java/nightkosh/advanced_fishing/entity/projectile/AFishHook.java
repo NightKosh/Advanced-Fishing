@@ -85,7 +85,7 @@ public abstract class AFishHook extends FishingHook {
         double d1 = player.getEyeY();
         double d2 = player.getZ() - f2 * 0.3;
         this.snapTo(d0, d1, d2, f1, f);
-        var vec3 = new Vec3(-f3, Mth.clamp(-(f5 / f4), -5, 5), -f2);
+        var vec3 = new Vec3(-f3, Math.clamp(-(f5 / f4), -5, 5), -f2);
         double d3 = vec3.length();
         vec3 = vec3.multiply(0.6 / d3 + this.random.triangle(0.5, 0.0103365),
                 0.6 / d3 + this.random.triangle(0.5, 0.0103365),
@@ -182,10 +182,6 @@ public abstract class AFishHook extends FishingHook {
 
     @Override
     public void tick() {
-        // code form FishingHook.tick()
-        this.syncronizedRandom.setSeed(this.getUUID().getLeastSignificantBits() ^ this.level().getGameTime());
-        this.getInterpolation().interpolate();
-
         // code form Projectile.tick()
         if (!this.hasBeenShot) {
             this.gameEvent(GameEvent.PROJECTILE_SHOOT, this.getOwner());
@@ -269,7 +265,7 @@ public abstract class AFishHook extends FishingHook {
                         this.outOfWaterTime = Math.max(0, this.outOfWaterTime - 1);
                         if (this.biting) {
                             this.setDeltaMovement(this.getDeltaMovement().add(0,
-                                    -0.1 * this.syncronizedRandom.nextFloat() * this.syncronizedRandom.nextFloat(),
+                                    -0.1 * this.random.nextFloat() * this.random.nextFloat(),
                                     0));
                         }
 

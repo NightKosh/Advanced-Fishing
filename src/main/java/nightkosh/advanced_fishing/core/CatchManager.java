@@ -65,7 +65,8 @@ public class CatchManager implements ICatchManager {
                     || h.is(Biomes.FROZEN_RIVER)
                     || h.is(Biomes.SNOWY_BEACH)
                     || h.is(Biomes.FROZEN_OCEAN)
-                    || h.is(Biomes.DEEP_FROZEN_OCEAN);//TODO tags?
+                    || h.is(Biomes.DEEP_FROZEN_OCEAN)
+                    || h.is(Biomes.ICE_CAVES);//TODO tags?
         }, CatchManager::getSnowyCatch);
         CATCH_WATER.put(h -> {
             return h.is(Biomes.SWAMP) || h.is(Biomes.MANGROVE_SWAMP);//TODO tags?
