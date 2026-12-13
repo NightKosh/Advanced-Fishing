@@ -1,0 +1,396 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/block",
+	"texture_size": [32, 16],
+	"textures": {
+		"crab_pot": "advanced_fishing:block/crab_pot",
+		"particle": "minecraft:block/spruce_planks"
+	},
+	"elements": [
+		{
+			"name": "Floor",
+			"from": [2, 0, 0],
+			"to": [14, 1.5, 16],
+			"faces": {
+				"north": {"uv": [10, 15, 16, 16], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [10, 15, 16, 16], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"up": {"uv": [10, 0, 16, 16], "texture": "#crab_pot"},
+				"down": {"uv": [10, 0, 16, 16], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Runner",
+			"from": [0, 0, 0],
+			"to": [2, 2, 16],
+			"faces": {
+				"north": {"uv": [1, 14, 2, 15], "texture": "#crab_pot"},
+				"east": {"uv": [8, 15, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [0, 14, 1, 15], "texture": "#crab_pot"},
+				"west": {"uv": [0, 15, 8, 16], "texture": "#crab_pot"},
+				"up": {"uv": [0, 15, 8, 16], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [8, 15, 0, 16], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Runner",
+			"from": [14, 0, 0],
+			"to": [16, 2, 16],
+			"faces": {
+				"north": {"uv": [0, 14, 1, 15], "texture": "#crab_pot"},
+				"east": {"uv": [0, 15, 8, 16], "texture": "#crab_pot"},
+				"south": {"uv": [1, 14, 2, 15], "texture": "#crab_pot"},
+				"west": {"uv": [8, 15, 0, 16], "texture": "#crab_pot"},
+				"up": {"uv": [8, 15, 0, 16], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [0, 15, 8, 16], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner",
+			"from": [0, 2, 0],
+			"to": [2, 7, 2],
+			"faces": {
+				"north": {"uv": [2.5, 10, 3.5, 15], "texture": "#crab_pot"},
+				"east": {"uv": [3.5, 10, 2.5, 15], "texture": "#crab_pot"},
+				"south": {"uv": [2.5, 10, 3.5, 15], "texture": "#crab_pot"},
+				"west": {"uv": [3.5, 10, 2.5, 15], "texture": "#crab_pot"},
+				"up": {"uv": [0, 14, 1, 15], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner back",
+			"from": [0, 2, 14],
+			"to": [2, 7, 16],
+			"faces": {
+				"north": {"uv": [3.5, 10, 2.5, 15], "texture": "#crab_pot"},
+				"east": {"uv": [2.5, 10, 3.5, 15], "texture": "#crab_pot"},
+				"south": {"uv": [3.5, 10, 2.5, 15], "texture": "#crab_pot"},
+				"west": {"uv": [2.5, 10, 3.5, 15], "texture": "#crab_pot"},
+				"up": {"uv": [1, 14, 0, 15], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner front left",
+			"from": [0, 5, 0.1],
+			"to": [7, 7, 2.1],
+			"rotation": {"angle": 45, "axis": "z", "origin": [0, 7, 2.1]},
+			"faces": {
+				"north": {"uv": [7.5, 15, 4, 13], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [4, 13, 7.5, 15], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"},
+				"up": {"uv": [4, 15, 7.5, 13], "texture": "#crab_pot"},
+				"down": {"uv": [4, 15, 7.5, 13], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner front top",
+			"from": [4.9, 9.95, 0],
+			"to": [11.1, 11.95, 2],
+			"rotation": {"angle": 0, "axis": "z", "origin": [4.9, 11.95, 2]},
+			"faces": {
+				"north": {"uv": [7, 12, 4, 10], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [4, 10, 7, 12], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"},
+				"up": {"uv": [4, 12, 7, 10], "texture": "#crab_pot"},
+				"down": {"uv": [4, 12, 7, 10], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner front right",
+			"from": [9, 5, 0.1],
+			"to": [16, 7, 2.1],
+			"rotation": {"angle": -45, "axis": "z", "origin": [16, 7, 2.1]},
+			"faces": {
+				"north": {"uv": [4, 15, 7.5, 13], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [7.5, 13, 4, 15], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"},
+				"up": {"uv": [7.5, 15, 4, 13], "texture": "#crab_pot"},
+				"down": {"uv": [7.5, 15, 4, 13], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner back left",
+			"from": [0, 5, 13.9],
+			"to": [7, 7, 15.9],
+			"rotation": {"angle": 45, "axis": "z", "origin": [0, 7, 15.9]},
+			"faces": {
+				"north": {"uv": [7.5, 13, 4, 15], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [4, 15, 7.5, 13], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"},
+				"up": {"uv": [4, 13, 7.5, 15], "texture": "#crab_pot"},
+				"down": {"uv": [4, 13, 7.5, 15], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner back right",
+			"from": [9, 5, 13.9],
+			"to": [16, 7, 15.9],
+			"rotation": {"angle": -45, "axis": "z", "origin": [16, 7, 15.9]},
+			"faces": {
+				"north": {"uv": [4, 13, 7.5, 15], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [7.5, 15, 4, 13], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"},
+				"up": {"uv": [7.5, 13, 4, 15], "texture": "#crab_pot"},
+				"down": {"uv": [7.5, 13, 4, 15], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner back top",
+			"from": [4.9, 9.95, 14],
+			"to": [11.1, 11.95, 16],
+			"rotation": {"angle": 0, "axis": "z", "origin": [4.9, 11.95, 16]},
+			"faces": {
+				"north": {"uv": [7, 10, 4, 12], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [4, 12, 7, 10], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"},
+				"up": {"uv": [4, 10, 7, 12], "texture": "#crab_pot"},
+				"down": {"uv": [4, 10, 7, 12], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Left net",
+			"from": [1, 1.5, 1.5],
+			"to": [1, 6.5, 14.5],
+			"faces": {
+				"east": {"uv": [0, 4, 6.5, 9], "texture": "#crab_pot"},
+				"west": {"uv": [0, 4, 6.5, 9], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Side rail",
+			"from": [0, 6, 2],
+			"to": [2, 7, 14],
+			"faces": {
+				"north": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"east": {"uv": [7, 15, 1, 16], "texture": "#crab_pot"},
+				"south": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"west": {"uv": [1, 15, 7, 16], "texture": "#crab_pot"},
+				"up": {"uv": [1, 15, 7, 16], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [7, 15, 1, 16], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner",
+			"from": [14, 2, 0],
+			"to": [16, 7, 2],
+			"faces": {
+				"north": {"uv": [3.5, 10, 2.5, 15], "texture": "#crab_pot"},
+				"east": {"uv": [2.5, 10, 3.5, 15], "texture": "#crab_pot"},
+				"south": {"uv": [3.5, 10, 2.5, 15], "texture": "#crab_pot"},
+				"west": {"uv": [2.5, 10, 3.5, 15], "texture": "#crab_pot"},
+				"up": {"uv": [0, 14, 1, 15], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Corner back",
+			"from": [14, 2, 14],
+			"to": [16, 7, 16],
+			"faces": {
+				"north": {"uv": [2.5, 10, 3.5, 15], "texture": "#crab_pot"},
+				"east": {"uv": [3.5, 10, 2.5, 15], "texture": "#crab_pot"},
+				"south": {"uv": [2.5, 10, 3.5, 15], "texture": "#crab_pot"},
+				"west": {"uv": [3.5, 10, 2.5, 15], "texture": "#crab_pot"},
+				"up": {"uv": [1, 14, 2, 15], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [0, 16, 0, 16], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Side net",
+			"from": [15, 1.5, 1.5],
+			"to": [15, 6.5, 14.5],
+			"faces": {
+				"east": {"uv": [0, 4, 6.5, 9], "texture": "#crab_pot"},
+				"west": {"uv": [0, 4, 6.5, 9], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Side rail",
+			"from": [14, 6, 2],
+			"to": [16, 7, 14],
+			"faces": {
+				"north": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"east": {"uv": [1, 15, 7, 16], "texture": "#crab_pot"},
+				"south": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"west": {"uv": [7, 15, 1, 16], "texture": "#crab_pot"},
+				"up": {"uv": [7, 15, 1, 16], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [1, 16, 7, 15], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Sloped Slat Left",
+			"from": [1, 7, 1.5],
+			"to": [6, 7, 14.5],
+			"rotation": {"angle": 45, "axis": "z", "origin": [1, 7, 1.5]},
+			"faces": {
+				"north": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"up": {"uv": [0, 4, 6.5, 9], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [0, 9, 6.5, 4], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Sloped Slat Right",
+			"from": [10, 7, 1.5],
+			"to": [15, 7, 14.5],
+			"rotation": {"angle": -45, "axis": "z", "origin": [15, 7, 1.5]},
+			"faces": {
+				"north": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"east": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"south": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"west": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"up": {"uv": [0, 4, 6.5, 9], "rotation": 90, "texture": "#crab_pot"},
+				"down": {"uv": [0, 9, 6.5, 4], "rotation": 90, "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Lid",
+			"from": [4.5, 10.2, 2],
+			"to": [11.5, 11.2, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-0.5, -0.2, 2]},
+			"faces": {
+				"north": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"east": {"uv": [13.5, 0, 14, 12], "rotation": 90, "texture": "#crab_pot"},
+				"south": {"uv": [0, 16, 0, 16], "texture": "#crab_pot"},
+				"west": {"uv": [13.5, 12, 14, 0], "rotation": 90, "texture": "#crab_pot"},
+				"up": {"uv": [10, 0, 13.5, 12], "texture": "#crab_pot"},
+				"down": {"uv": [10, 0, 13.5, 12], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "End net",
+			"from": [1.5, 1.5, 1],
+			"to": [4.5, 6.5, 1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-0.5, 0, 0]},
+			"faces": {
+				"north": {"uv": [0, 4, 1.5, 9], "texture": "#crab_pot"},
+				"south": {"uv": [0, 4, 1.5, 9], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "End net",
+			"from": [11.5, 1.5, 1],
+			"to": [14.5, 6.5, 1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0.5, 0, 0]},
+			"faces": {
+				"north": {"uv": [0, 4, 1.5, 9], "texture": "#crab_pot"},
+				"south": {"uv": [0, 4, 1.5, 9], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Upper net",
+			"from": [1.5, 6.5, 1],
+			"to": [14.5, 10.5, 1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-2.5, -0.5, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 6.5, 4], "texture": "#crab_pot"},
+				"south": {"uv": [0, 0, 6.5, 4], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "End net",
+			"from": [1.5, 1.5, 15],
+			"to": [14.5, 10.5, 15],
+			"faces": {
+				"north": {"uv": [0, 0, 6.5, 9], "texture": "#crab_pot"},
+				"south": {"uv": [0, 0, 6.5, 9], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Entrance post",
+			"from": [4, 2.5, 0.25],
+			"to": [5, 6.5, 1.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, -14]},
+			"faces": {
+				"north": {"uv": [0, 10, 0.5, 14], "texture": "#crab_pot"},
+				"east": {"uv": [0, 10, 0.5, 14], "texture": "#crab_pot"},
+				"south": {"uv": [0, 10, 0.5, 14], "texture": "#crab_pot"},
+				"west": {"uv": [0, 10, 0.5, 14], "texture": "#crab_pot"},
+				"up": {"uv": [4, 9, 4.5, 10], "texture": "#crab_pot"},
+				"down": {"uv": [4, 9, 4.5, 10], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Entrance post",
+			"from": [11, 2.5, 0.25],
+			"to": [12, 6.5, 1.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, -14]},
+			"faces": {
+				"north": {"uv": [0, 10, 0.5, 14], "texture": "#crab_pot"},
+				"east": {"uv": [0, 10, 0.5, 14], "texture": "#crab_pot"},
+				"south": {"uv": [0, 10, 0.5, 14], "texture": "#crab_pot"},
+				"west": {"uv": [0, 10, 0.5, 14], "texture": "#crab_pot"},
+				"up": {"uv": [4, 9, 4.5, 10], "texture": "#crab_pot"},
+				"down": {"uv": [4, 9, 4.5, 10], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Entrance rail top",
+			"from": [4, 6.5, 0.25],
+			"to": [12, 7.5, 1.75],
+			"faces": {
+				"north": {"uv": [0, 9, 3.5, 10], "texture": "#crab_pot"},
+				"east": {"uv": [4, 9, 4.5, 10], "texture": "#crab_pot"},
+				"south": {"uv": [0, 9, 3.5, 10], "texture": "#crab_pot"},
+				"west": {"uv": [4, 9, 4.5, 10], "texture": "#crab_pot"},
+				"up": {"uv": [0, 9, 3.5, 10], "texture": "#crab_pot"},
+				"down": {"uv": [0, 9, 3.5, 10], "texture": "#crab_pot"}
+			}
+		},
+		{
+			"name": "Entrance rail bottom",
+			"from": [4, 1.5, 0.25],
+			"to": [12, 2.5, 1.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -5, 0]},
+			"faces": {
+				"north": {"uv": [0, 9, 3.5, 10], "texture": "#crab_pot"},
+				"east": {"uv": [4, 9, 4.5, 10], "texture": "#crab_pot"},
+				"south": {"uv": [0, 9, 3.5, 10], "texture": "#crab_pot"},
+				"west": {"uv": [4, 9, 4.5, 10], "texture": "#crab_pot"},
+				"up": {"uv": [0, 9, 3.5, 10], "texture": "#crab_pot"},
+				"down": {"uv": [0, 9, 3.5, 10], "texture": "#crab_pot"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [70, 0, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [70, 0, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_righthand": {
+			"translation": [5, 0, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_lefthand": {
+			"translation": [5, 0, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"ground": {
+			"translation": [0, 3.75, 0]
+		},
+		"gui": {
+			"rotation": [25, -145, 0],
+			"translation": [0, 1, 0],
+			"scale": [0.66, 0.66, 0.66]
+		},
+		"head": {
+			"translation": [0, 14, 0]
+		}
+	}
+}

@@ -19,6 +19,10 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.Shapes;
+import net.minecraft.world.phys.shapes.VoxelShape;
 import nightkosh.advanced_fishing.block_entity.CrabPotBlockEntity;
 import nightkosh.advanced_fishing.core.AFBlockEntities;
 import nightkosh.advanced_fishing.core.AFBlocks;
@@ -32,6 +36,17 @@ import static net.minecraft.world.level.block.state.properties.BlockStatePropert
  * @license Lesser GNU Public License v3 (http://www.gnu.org/licenses/lgpl.html)
  */
 public class CrabPotBlock extends BaseEntityBlock implements SimpleWaterloggedBlock {
+
+    private static final VoxelShape SHAPE = Shapes.or(
+            Block.box(0, 0, 0, 16, 7, 16),
+            Block.box(1, 7, 0, 15, 9, 16),
+            Block.box(3, 9, 0, 13, 11, 16),
+            Block.box(5, 11, 0, 11, 12, 16));
+
+    @Override
+    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+        return SHAPE;
+    }
 
     public CrabPotBlock() {
         super(BlockBehaviour.Properties.of()
