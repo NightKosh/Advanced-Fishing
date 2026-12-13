@@ -7,6 +7,8 @@
   "item.advanced_fishing.fishing_dynamite": "Рыбацкий динамит",
   "item.advanced_fishing.fishing_dynamite.description": "Бросьте в любую жидкость, кроме лавы.",
   "item.advanced_fishing.crab_pot": "Краболовка",
+  "item.advanced_fishing.crab_pot.description": "Работает под водой, если вокруг хотя бы 10 блоков воды.",
+  "item.advanced_fishing.crab_pot.depth": "Прямо над краболовкой нужно минимум 2 блока воды.",
 
   "item.advanced_fishing.blue_jellyfish": "Медуза",
   "item.advanced_fishing.magma_jellyfish": "Лавовая медуза",

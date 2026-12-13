@@ -2,16 +2,14 @@ package nightkosh.advanced_fishing.core;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.sounds.BlockSoundSets;
-import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import nightkosh.advanced_fishing.api.ModInfo;
 import nightkosh.advanced_fishing.block.CrabPotBlock;
+import nightkosh.advanced_fishing.block_item.CrabPotBlockItem;
 
 import java.util.function.Supplier;
 
@@ -31,12 +29,12 @@ public class AFBlocks {
             Registries.BLOCK,
             fromNamespaceAndPath(ModInfo.ID, "crab_pot"));
     public static final DeferredHolder<Block, CrabPotBlock> CRAB_POT =
-            registerBlock("crab_pot", CRAB_POT_RK, CrabPotBlock::new);
+            registerCrabPot("crab_pot", CRAB_POT_RK, CrabPotBlock::new);
 
-    private static <T extends Block> DeferredHolder<Block, T> registerBlock(
+    private static <T extends Block> DeferredHolder<Block, T> registerCrabPot(
             String name, ResourceKey resourceKey, Supplier<T> factory) {
         var block = BLOCKS_REGISTER.register(name, factory);
-        AFItems.ITEMS_REGISTER.register(name, () -> new BlockItem(block.get(),
+        AFItems.ITEMS_REGISTER.register(name, () -> new CrabPotBlockItem(block.get(),
                 new Item.Properties()
                         .stacksTo(64)
                         .setId(AFItems.blockIdToItemId(resourceKey))));

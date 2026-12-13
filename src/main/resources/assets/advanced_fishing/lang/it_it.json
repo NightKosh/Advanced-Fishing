@@ -7,6 +7,8 @@
   "item.advanced_fishing.fishing_dynamite": "Fishing Dynamite",
   "item.advanced_fishing.fishing_dynamite.description": "Throw into any liquid except lava.",
   "item.advanced_fishing.crab_pot": "Crab Pot",
+  "item.advanced_fishing.crab_pot.description": "Requires submersion and at least 10 surrounding water blocks.",
+  "item.advanced_fishing.crab_pot.depth": "Keep at least 2 water blocks directly above the pot.",
 
   "item.advanced_fishing.blue_jellyfish": "Medusa",
   "item.advanced_fishing.magma_jellyfish": "Medusa Magma",

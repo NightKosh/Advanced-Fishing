@@ -7,6 +7,8 @@
   "item.advanced_fishing.fishing_dynamite": "Рибальський динаміт",
   "item.advanced_fishing.fishing_dynamite.description": "Киньте в будь-яку рідину, крім лави.",
   "item.advanced_fishing.crab_pot": "Краболовка",
+  "item.advanced_fishing.crab_pot.description": "Працює під водою, якщо навколо є хоча б 10 блоків води.",
+  "item.advanced_fishing.crab_pot.depth": "Прямо над краболовкою потрібно щонайменше 2 блоки води.",
 
   "item.advanced_fishing.blue_jellyfish": "Медуза",
   "item.advanced_fishing.magma_jellyfish": "Лавова медуза",
