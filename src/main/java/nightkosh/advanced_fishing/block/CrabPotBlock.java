@@ -49,9 +49,7 @@ public class CrabPotBlock extends BaseEntityBlock implements SimpleWaterloggedBl
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
-        return context.getClickedFluidState().isSourceOfType(Fluids.WATER) ?
-                defaultBlockState().setValue(WATERLOGGED, true) :
-                null;
+        return defaultBlockState().setValue(WATERLOGGED, context.getClickedFluidState().isSourceOfType(Fluids.WATER));
     }
 
     @Override

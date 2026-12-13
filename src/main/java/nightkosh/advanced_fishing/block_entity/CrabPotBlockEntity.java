@@ -63,13 +63,17 @@ public class CrabPotBlockEntity extends BaseContainerBlockEntity {
     }
 
     private static boolean hasEnoughWater(Level level, BlockPos pos) {
-        int water = 0;
-        for (var neighbor : BlockPos.betweenClosed(pos.offset(-1, -1, -1), pos.offset(1, 1, 1))) {
-            water++;
-            if (!neighbor.equals(pos) &&
-                    level.getFluidState(neighbor).is(FluidTags.WATER) &&
-                    water >= 10) {
-                return true;
+        if (level.getFluidState(pos.above()).is(FluidTags.WATER) &&
+                level.getFluidState(pos.above(2)).is(FluidTags.WATER)) {
+            int water = 0;
+            for (var neighbor : BlockPos.betweenClosed(pos.offset(-1, -1, -1), pos.offset(1, 1, 1))) {
+                if (neighbor.equals(pos) || !level.getFluidState(neighbor).is(FluidTags.WATER)) {
+                    continue;
+                }
+                water++;
+                if (water >= 10) {
+                    return true;
+                }
             }
         }
         return false;
@@ -128,7 +132,7 @@ public class CrabPotBlockEntity extends BaseContainerBlockEntity {
 
     @Override
     protected Component getDefaultName() {
-        return getBlockState().getBlock().getName();
+        return Component.translatable("item.advanced_fishing.crab_pot");
     }
 
     @Override
