@@ -1,6 +1,9 @@
 package nightkosh.advanced_fishing.event.client;
 
 import net.minecraft.client.core.registries.ClientRegistries;
+import net.minecraft.client.gui.screens.MenuScreens;
+import nightkosh.advanced_fishing.gui.CrabPotMenu;
+import nightkosh.advanced_fishing.core.AFMenus;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.ItemEntityRenderer;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
@@ -15,6 +18,7 @@ import nightkosh.advanced_fishing.core.AFEntities;
 import nightkosh.advanced_fishing.entity.Chum;
 import nightkosh.advanced_fishing.entity.projectile.ChumBucket;
 import nightkosh.advanced_fishing.entity.projectile.FishingDynamite;
+import nightkosh.advanced_fishing.gui.CrabPotScreen;
 import nightkosh.advanced_fishing.renderer.AFFishingHookRenderer;
 import nightkosh.advanced_fishing.renderer.ChumRenderer;
 
@@ -29,6 +33,9 @@ public class AFClientSetup {
 
     @SubscribeEvent
     public static void entityRenderers(RegisterEvent event) {
+        event.register(ClientRegistries.MENU_SCREEN, helper -> helper.register(
+                AFMenus.CRAB_POT_MENU.getId(),
+                (MenuScreens.ScreenConstructor<CrabPotMenu, CrabPotScreen>) CrabPotScreen::new));
         event.register(ClientRegistries.ENTITY_RENDERER, helper -> {
             helper.register(
                     AFEntities.getCustomFishHook().builtInRegistryHolder().key().identifier(),

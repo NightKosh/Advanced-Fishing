@@ -29,6 +29,9 @@ public class ModAdvancedFishing {
         container.registerConfig(ModConfig.Type.LOCAL, AFConfig.SPEC, ModInfo.ID + ".toml");
 
         AFTabs.register(eventBus);
+        AFBlocks.register(eventBus);
+        AFBlockEntities.register(eventBus);
+        AFMenus.register(eventBus);
         AFItems.register(eventBus);
         AFEntities.register(eventBus);
 
