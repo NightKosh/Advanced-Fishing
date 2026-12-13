@@ -15,6 +15,7 @@ import nightkosh.advanced_fishing.entity.item.FireproofItemEntity;
 import nightkosh.advanced_fishing.entity.projectile.AdvancedFishHook;
 import nightkosh.advanced_fishing.entity.projectile.LavaFishHook;
 import nightkosh.advanced_fishing.entity.projectile.ChumBucket;
+import nightkosh.advanced_fishing.entity.projectile.FishingDynamite;
 
 import static net.minecraft.resources.Identifier.fromNamespaceAndPath;
 
@@ -31,6 +32,7 @@ public class AFEntities {
     public static final String FIREPROOF_ITEM_ID = "fireproof_item";
     public static final String CHUM_ID = "chum";
     public static final String CHUM_BUCKET_ID = "chum_bucket";
+    public static final String FISHING_DYNAMITE_ID = "fishing_dynamite";
 
     public static final Identifier CUSTOM_FISH_HOOK_NAME = fromNamespaceAndPath(ModInfo.ID, CUSTOM_FISH_HOOK_ID);
     public static final Identifier LAVA_FISH_HOOK_NAME = fromNamespaceAndPath(ModInfo.ID, LAVA_FISH_HOOK_ID);
@@ -93,6 +95,19 @@ public class AFEntities {
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
                                     fromNamespaceAndPath(ModInfo.ID, CHUM_BUCKET_ID))));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<FishingDynamite>> FISHING_DYNAMITE =
+            ENTITY_TYPES_REGISTER.register(FISHING_DYNAMITE_ID,
+                    () -> EntityType.Builder.of(
+                                    (EntityType<FishingDynamite> entityType, Level level) -> new FishingDynamite(entityType, level),
+                                    MobCategory.MISC)
+                            .sized(0.25F, 0.25F)
+                            .clientTrackingRange(4)
+                            .updateInterval(10)
+                            .noLootTable()
+                            .build(ResourceKey.create(
+                                    Registries.ENTITY_TYPE,
+                                    fromNamespaceAndPath(ModInfo.ID, FISHING_DYNAMITE_ID))));
 
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES_REGISTER.register(eventBus);

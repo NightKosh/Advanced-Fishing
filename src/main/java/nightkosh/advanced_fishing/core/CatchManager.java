@@ -138,13 +138,17 @@ public class CatchManager implements ICatchManager {
     }
 
     public static List<ItemStack> getWaterCatch(LootParams.Builder lootBuilder, Level level, BlockPos pos, float luck) {
+        return getWaterCatch(lootBuilder, level, pos, luck, true);
+    }
+
+    public static List<ItemStack> getWaterCatch(LootParams.Builder lootBuilder, Level level, BlockPos pos, float luck, boolean withJunk) {
         int chance = getChance(level.getRandom(), luck);
 
         if (AFConfig.DEBUG_MODE.get()) {
             LOGGER.info("Get fishing catch from water");
         }
 
-        if (chance < 10) {
+        if (withJunk && chance < 10) {
             if (AFConfig.DEBUG_MODE.get()) {
                 LOGGER.info("Going to catch junk");
             }

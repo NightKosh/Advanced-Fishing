@@ -4,6 +4,8 @@
   "item.advanced_fishing.blazing_fishing_pole": "Пылающая удочка",
   "item.advanced_fishing.chum_bucket": "Прикормка",
   "item.advanced_fishing.chum_bucket.description": "Бросьте в воду, что бы привлечь рыбу.",
+  "item.advanced_fishing.fishing_dynamite": "Рыбацкий динамит",
+  "item.advanced_fishing.fishing_dynamite.description": "Бросьте в любую жидкость, кроме лавы.",
 
   "item.advanced_fishing.blue_jellyfish": "Медуза",
   "item.advanced_fishing.magma_jellyfish": "Лавовая медуза",
@@ -81,6 +83,8 @@
   "advancement.advanced_fishing.root.desc": "Поймайте новую рыбу.",
   "advancement.advanced_fishing.feeding_frenzy": "Рыбный жор.",
   "advancement.advanced_fishing.feeding_frenzy.desc": "Используйте прикормку для привлечения рыбы.",
+  "advancement.advanced_fishing.is_this_even_legal": "А это вообще легально?",
+  "advancement.advanced_fishing.is_this_even_legal.desc": "Вас заметили за ловлей рыбы динамитом.",
   "advancement.advanced_fishing.luminous_float": "Сияющий поплавок",
   "advancement.advanced_fishing.luminous_float.desc": "Развейте ночную тьму сияющим поплавком.",
   "advancement.advanced_fishing.awakened_rod": "Пробуждённая удочка",

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "fishing_dynamite",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:tnt"
+  ],
+  "result": {
+    "id": "advanced_fishing:fishing_dynamite",
+    "count": 2
+  }
+}

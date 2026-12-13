@@ -14,6 +14,7 @@ import nightkosh.advanced_fishing.api.ModInfo;
 import nightkosh.advanced_fishing.core.AFEntities;
 import nightkosh.advanced_fishing.entity.Chum;
 import nightkosh.advanced_fishing.entity.projectile.ChumBucket;
+import nightkosh.advanced_fishing.entity.projectile.FishingDynamite;
 import nightkosh.advanced_fishing.renderer.AFFishingHookRenderer;
 import nightkosh.advanced_fishing.renderer.ChumRenderer;
 
@@ -49,6 +50,8 @@ public class AFClientSetup {
                     AFEntities.CHUM_BUCKET.getId(),
                     (EntityRendererProvider<ChumBucket>) ThrownItemRenderer::new
             );
+            helper.register(AFEntities.FISHING_DYNAMITE.getId(),
+                    (EntityRendererProvider<FishingDynamite>) ThrownItemRenderer::new);
         });
     }
 

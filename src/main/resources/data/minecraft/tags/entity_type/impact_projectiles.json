@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "advanced_fishing:chum_bucket"
+    "advanced_fishing:chum_bucket",
+    "advanced_fishing:fishing_dynamite"
   ]
 }

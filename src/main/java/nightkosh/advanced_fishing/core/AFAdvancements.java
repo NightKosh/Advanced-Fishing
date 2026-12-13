@@ -19,6 +19,7 @@ public class AFAdvancements {
     public static final Identifier ROOT = fromNamespaceAndPath(ModInfo.ID, "root");
 
     public static final Identifier FEEDING_FRENZY = fromNamespaceAndPath(ModInfo.ID, "feeding_frenzy");
+    public static final Identifier IS_THIS_EVEN_LEGAL = fromNamespaceAndPath(ModInfo.ID, "is_this_even_legal");
     public static final Identifier LUMINOUS_FLOAT = fromNamespaceAndPath(ModInfo.ID, "luminous_float");
     public static final Identifier AWAKENED_ROD = fromNamespaceAndPath(ModInfo.ID, "awakened_rod");
     public static final Identifier INFERNAL_LINE = fromNamespaceAndPath(ModInfo.ID, "infernal_line");

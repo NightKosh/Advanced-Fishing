@@ -28,6 +28,7 @@ public class AFTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(AFItems.getBlazingFishingPole());
                         output.accept(AFItems.CHUM_BUCKET.get());
+                        output.accept(AFItems.FISHING_DYNAMITE.get());
 
                         for (var fishType : EnumFishType.values()) {
                             output.accept(new ItemStack(AFItems.getFish(fishType)));

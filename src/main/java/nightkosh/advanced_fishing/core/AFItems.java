@@ -10,6 +10,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import nightkosh.advanced_fishing.api.EnumFishType;
 import nightkosh.advanced_fishing.api.ModInfo;
 import nightkosh.advanced_fishing.item.ChumBucketItem;
+import nightkosh.advanced_fishing.item.FishingDynamiteItem;
 import nightkosh.advanced_fishing.item.ItemBlazingFishingRod;
 import nightkosh.advanced_fishing.item.ItemFish;
 
@@ -34,6 +35,9 @@ public class AFItems {
 
     public static final DeferredHolder<Item, ChumBucketItem> CHUM_BUCKET =
             ITEMS_REGISTER.register("chum_bucket", ChumBucketItem::new);
+
+    public static final DeferredHolder<Item, FishingDynamiteItem> FISHING_DYNAMITE =
+            ITEMS_REGISTER.register("fishing_dynamite", FishingDynamiteItem::new);
 
     // fish
     private static final Map<EnumFishType, DeferredHolder<Item, ItemFish>> FISHES = new HashMap<>();

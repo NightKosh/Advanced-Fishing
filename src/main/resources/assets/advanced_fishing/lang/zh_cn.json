@@ -4,6 +4,8 @@
   "item.advanced_fishing.blazing_fishing_pole": "烈焰钓竿",
   "item.advanced_fishing.chum_bucket": "Chum Bucket",
   "item.advanced_fishing.chum_bucket.description": "Toss it into the water to attract fish",
+  "item.advanced_fishing.fishing_dynamite": "Fishing Dynamite",
+  "item.advanced_fishing.fishing_dynamite.description": "Throw into any liquid except lava.",
 
   "item.advanced_fishing.blue_jellyfish": "水母",
   "item.advanced_fishing.magma_jellyfish": "熔岩水母",
@@ -81,6 +83,8 @@
   "advancement.advanced_fishing.root.desc": "Catch one of the new fish.",
   "advancement.advanced_fishing.feeding_frenzy": "Feeding Frenzy",
   "advancement.advanced_fishing.feeding_frenzy.desc": "Use a chum bucket to attract fish for a while.",
+  "advancement.advanced_fishing.is_this_even_legal": "Is This Even Legal?",
+  "advancement.advanced_fishing.is_this_even_legal.desc": "You've been caught fishing with dynamite",
   "advancement.advanced_fishing.luminous_float": "Luminous Float",
   "advancement.advanced_fishing.luminous_float.desc": "Light the water with a glowing bobber.",
   "advancement.advanced_fishing.awakened_rod": "Awakened Rod",

@@ -1,0 +1,17 @@
+{
+  "parent": "advanced_fishing:feeding_frenzy",
+  "display": {
+    "icon": { "id": "minecraft:tnt" },
+    "title": { "translate": "advancement.advanced_fishing.is_this_even_legal" },
+    "description": { "translate": "advancement.advanced_fishing.is_this_even_legal.desc" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "triggered": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
