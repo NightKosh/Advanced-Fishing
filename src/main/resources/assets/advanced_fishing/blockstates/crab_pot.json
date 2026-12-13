@@ -1,5 +1,8 @@
 {
   "variants": {
-    "": { "model": "advanced_fishing:block/crab_pot" }
+    "facing=north": { "model": "advanced_fishing:block/crab_pot" },
+    "facing=east": { "model": "advanced_fishing:block/crab_pot", "y": 90 },
+    "facing=south": { "model": "advanced_fishing:block/crab_pot", "y": 180 },
+    "facing=west": { "model": "advanced_fishing:block/crab_pot", "y": 270 }
   }
 }

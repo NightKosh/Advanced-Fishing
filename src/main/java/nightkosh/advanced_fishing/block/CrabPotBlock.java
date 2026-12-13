@@ -27,6 +27,9 @@ import nightkosh.advanced_fishing.block_entity.CrabPotBlockEntity;
 import nightkosh.advanced_fishing.core.AFBlockEntities;
 import nightkosh.advanced_fishing.core.AFBlocks;
 
+import java.util.Map;
+
+import static net.minecraft.world.level.block.state.properties.BlockStateProperties.HORIZONTAL_FACING;
 import static net.minecraft.world.level.block.state.properties.BlockStateProperties.WATERLOGGED;
 
 /**
@@ -42,10 +45,11 @@ public class CrabPotBlock extends BaseEntityBlock implements SimpleWaterloggedBl
             Block.box(1, 7, 0, 15, 9, 16),
             Block.box(3, 9, 0, 13, 11, 16),
             Block.box(5, 11, 0, 11, 12, 16));
+    private static final Map<Direction, VoxelShape> SHAPES = Shapes.rotateHorizontal(SHAPE);
 
     @Override
     protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return SHAPE;
+        return SHAPES.get(state.getValue(HORIZONTAL_FACING));
     }
 
     public CrabPotBlock() {
@@ -54,17 +58,29 @@ public class CrabPotBlock extends BaseEntityBlock implements SimpleWaterloggedBl
                 .sound(BlockSoundSets.WOOD)
                 .noOcclusion()
                 .setId(AFBlocks.CRAB_POT_RK));
-        registerDefaultState(defaultBlockState().setValue(WATERLOGGED, false));
+        registerDefaultState(defaultBlockState().setValue(HORIZONTAL_FACING, Direction.NORTH).setValue(WATERLOGGED, false));
     }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(WATERLOGGED);
+        builder.add(HORIZONTAL_FACING, WATERLOGGED);
     }
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
-        return defaultBlockState().setValue(WATERLOGGED, context.getClickedFluidState().isSourceOfType(Fluids.WATER));
+        return defaultBlockState()
+                .setValue(HORIZONTAL_FACING, context.getHorizontalDirection().getOpposite())
+                .setValue(WATERLOGGED, context.getClickedFluidState().isSourceOfType(Fluids.WATER));
+    }
+
+    @Override
+    protected BlockState rotate(BlockState state, Rotation rotation) {
+        return state.setValue(HORIZONTAL_FACING, rotation.rotate(state.getValue(HORIZONTAL_FACING)));
+    }
+
+    @Override
+    protected BlockState mirror(BlockState state, Mirror mirror) {
+        return state.rotate(mirror.getRotation(state.getValue(HORIZONTAL_FACING)));
     }
 
     @Override
