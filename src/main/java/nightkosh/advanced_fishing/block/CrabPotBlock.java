@@ -2,7 +2,9 @@ package nightkosh.advanced_fishing.block;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -71,6 +73,23 @@ public class CrabPotBlock extends BaseEntityBlock implements SimpleWaterloggedBl
         return defaultBlockState()
                 .setValue(HORIZONTAL_FACING, context.getHorizontalDirection().getOpposite())
                 .setValue(WATERLOGGED, context.getClickedFluidState().isSourceOfType(Fluids.WATER));
+    }
+
+    @Override
+    public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
+        if (state.getValue(WATERLOGGED) &&
+                random.nextInt(4) == 0 &&
+                level.getFluidState(pos.above()).is(FluidTags.WATER) &&
+                level.getFluidState(pos.above(2)).is(FluidTags.WATER)) {
+            int count = 2 + random.nextInt(5);
+            for (int i = 0; i < count; i++) {
+                level.addParticle(ParticleTypes.BUBBLE,
+                        pos.getX() + 0.3 + random.nextDouble() * 0.4,
+                        pos.getY() + 0.8 + random.nextDouble() * 0.2,
+                        pos.getZ() + 0.3 + random.nextDouble() * 0.4,
+                        0, 0.5, 0);
+            }
+        }
     }
 
     @Override
