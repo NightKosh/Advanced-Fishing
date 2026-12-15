@@ -72,6 +72,7 @@ public enum EnumFishType {
 
     CRAYFISH("crayfish", 1, 0.05F),
     BLUE_CRAYFISH("blue_crayfish", 1, 0.05F, Rarity.UNCOMMON),
+    BRIMSTONE_CRAYFISH("brimstone_crayfish", 1, 0.05F, Rarity.UNCOMMON),
     LOBSTER("lobster", 1, 0.05F, Rarity.UNCOMMON),
     SHRIMP("shrimp", 1, 0.05F),
     CORAL_CRAB_TUBE("coral_crab_tube", 1, 0.05F, Rarity.RARE),
@@ -82,7 +83,6 @@ public enum EnumFishType {
     SNOW_CRAB("snow_crab", 1, 0.05F, Rarity.UNCOMMON),
     KING_CRAB("king_crab", 1, 0.05F, Rarity.RARE),
     SPIDER_CRAB("spider_crab", 1, 0.05F, Rarity.UNCOMMON),
-    BRIMSTONE_CRAYFISH("brimstone_crayfish", 1, 0.05F, Rarity.UNCOMMON),
     VERMILION_CRAB("vermilion_crab", 1, 0.05F, Rarity.RARE);
 
     private final String name;
