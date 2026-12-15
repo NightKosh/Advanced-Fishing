@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "group" : "fish_to_mushroom",
   "category": "misc",
   "ingredients": [
     "advanced_fishing:brown_shroomfin"
