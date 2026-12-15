@@ -15,6 +15,7 @@
   },
   "rewards": {
     "recipes": [
+      "advanced_fishing:crab_to_brain_coral_block",
       "advanced_fishing:campfire/cooked_coral_crab_brain",
       "advanced_fishing:smelting/cooked_coral_crab_brain",
       "advanced_fishing:smoking/cooked_coral_crab_brain"

@@ -15,6 +15,7 @@
   },
   "rewards": {
     "recipes": [
+      "advanced_fishing:crab_to_horn_coral_block",
       "advanced_fishing:campfire/cooked_coral_crab_horn",
       "advanced_fishing:smelting/cooked_coral_crab_horn",
       "advanced_fishing:smoking/cooked_coral_crab_horn"

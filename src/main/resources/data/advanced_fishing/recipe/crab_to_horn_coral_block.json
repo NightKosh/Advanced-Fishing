@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group" : "crab_to_coral",
+  "category": "building",
+  "pattern": [
+    "cc",
+    "cc"
+  ],
+  "key": {
+    "c": "advanced_fishing:coral_crab_horn"
+  },
+  "result": {
+    "id": "minecraft:horn_coral_block",
+    "count": 1
+  }
+}
