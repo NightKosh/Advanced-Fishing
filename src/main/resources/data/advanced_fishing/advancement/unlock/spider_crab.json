@@ -15,6 +15,7 @@
   },
   "rewards": {
     "recipes": [
+      "advanced_fishing:spider_crab_to_calcite",
       "advanced_fishing:campfire/cooked_spider_crab",
       "advanced_fishing:smelting/cooked_spider_crab",
       "advanced_fishing:smoking/cooked_spider_crab"

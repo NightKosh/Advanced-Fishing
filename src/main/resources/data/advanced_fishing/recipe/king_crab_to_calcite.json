@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "crab_to_calcite",
+  "category": "building",
+  "pattern": [
+    "cc",
+    "cc"
+  ],
+  "key": {
+    "c": "advanced_fishing:king_crab"
+  },
+  "result": {
+    "id": "minecraft:calcite",
+    "count": 1
+  }
+}
