@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "name": "crab_pot_ocean_warm",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:shrimp",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:coral_crab_tube",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:coral_crab_brain",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:coral_crab_bubble",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:coral_crab_fire",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:coral_crab_horn",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:sea_pickle",
+          "weight": 10
+        }
+      ]
+    }
+  ]
+}

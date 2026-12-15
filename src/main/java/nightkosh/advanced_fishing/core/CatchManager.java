@@ -338,4 +338,29 @@ public class CatchManager implements ICatchManager {
         return random.nextInt(100) + Math.round(luck);
     }
 
+    public static Identifier getCrabPotTable(Holder<Biome> biome) {
+        if (biome.is(Biomes.SULFUR_CAVES)) {
+            return LootTables.CRAB_POT_SULFUR_CAVES;
+        }
+        if (biome.is(Biomes.ICE_CAVES)) {
+            return LootTables.CRAB_POT_SNOWY_CAVE;
+        }
+        if (biome.is(Biomes.SWAMP) || biome.is(Biomes.MANGROVE_SWAMP)) {
+            return LootTables.CRAB_POT_SWAMP;
+        }
+        if (biome.is(BiomeTags.IS_DEEP_OCEAN)) {
+            return LootTables.CRAB_POT_OCEAN_DEEP;
+        }
+        if (biome.is(Biomes.WARM_OCEAN)) {
+            return LootTables.CRAB_POT_OCEAN_WARM;
+        }
+        if (biome.is(Biomes.COLD_OCEAN) || biome.is(Biomes.FROZEN_OCEAN)) {
+            return LootTables.CRAB_POT_OCEAN_COLD;
+        }
+        if (biome.is(BiomeTags.IS_OCEAN) || biome.is(BiomeTags.IS_BEACH)) {
+            return LootTables.CRAB_POT_OCEAN;
+        }
+        return LootTables.CRAB_POT_DEFAULT;
+    }
+
 }

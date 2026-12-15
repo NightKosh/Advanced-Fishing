@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "name": "crab_pot_sulfur_caves",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:brimstone_crayfish",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:vermilion_crab",
+          "weight": 40
+        }
+      ]
+    }
+  ]
+}

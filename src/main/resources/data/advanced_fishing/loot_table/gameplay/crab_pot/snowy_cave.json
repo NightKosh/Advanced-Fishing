@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "name": "crab_pot_snowy_cave",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:crayfish",
+          "weight": 70
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:snow_crab",
+          "weight": 30
+        }
+      ]
+    }
+  ]
+}

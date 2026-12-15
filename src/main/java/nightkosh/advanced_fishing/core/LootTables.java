@@ -57,6 +57,16 @@ public class LootTables {
     public static final Identifier FISHING_DEAD = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/dead/fishing");
     public static final Identifier FISHING_DEAD_TREASURE = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/dead/treasure");
 
+    public static final Identifier CRAB_POT_JUNK = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/junk");
+    public static final Identifier CRAB_POT_DEFAULT = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/default");
+    public static final Identifier CRAB_POT_SWAMP = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/swamp");
+    public static final Identifier CRAB_POT_OCEAN = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/ocean");
+    public static final Identifier CRAB_POT_OCEAN_WARM = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/ocean_warm");
+    public static final Identifier CRAB_POT_OCEAN_COLD = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/ocean_cold");
+    public static final Identifier CRAB_POT_OCEAN_DEEP = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/ocean_deep");
+    public static final Identifier CRAB_POT_SNOWY_CAVE = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/snowy_cave");
+    public static final Identifier CRAB_POT_SULFUR_CAVES = fromNamespaceAndPath(ModInfo.ID, "gameplay/crab_pot/sulfur_caves");
+
     public static final Identifier INJECT_NETHER_BRIDGE = fromNamespaceAndPath(ModInfo.ID, "inject/nether_bridge");
 
 }

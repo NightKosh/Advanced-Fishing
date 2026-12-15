@@ -3,6 +3,7 @@ package nightkosh.advanced_fishing.block_entity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
 import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.FluidTags;
 import net.minecraft.world.Container;
 import net.minecraft.world.ContainerHelper;
@@ -15,9 +16,15 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BaseContainerBlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.storage.loot.LootParams;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
+import net.minecraft.world.phys.Vec3;
 import nightkosh.advanced_fishing.core.AFBlockEntities;
+import nightkosh.advanced_fishing.core.AFBlocks;
+import nightkosh.advanced_fishing.core.CatchManager;
+import nightkosh.advanced_fishing.core.LootTables;
 import nightkosh.advanced_fishing.gui.CrabPotMenu;
 
 /**
@@ -30,6 +37,7 @@ public class CrabPotBlockEntity extends BaseContainerBlockEntity {
 
     public static final int SIZE = 8;
     private static final int CATCH_SECONDS = 30;
+    private static final int JUNK_CHANCE_PERCENT = 25;
     public static final Item BAIT = Items.ROTTEN_FLESH;
     private NonNullList<ItemStack> items = NonNullList.withSize(SIZE, ItemStack.EMPTY);
     private int seconds;
@@ -39,24 +47,15 @@ public class CrabPotBlockEntity extends BaseContainerBlockEntity {
     }
 
     public static void tick(Level level, BlockPos pos, BlockState state, CrabPotBlockEntity pot) {
-        if (level.getGameTime() % 20 == 0 &&
-                pot.getItem(0).is(Items.ROTTEN_FLESH) &&
+        if (level instanceof ServerLevel serverLevel &&
+                level.getGameTime() % 20 == 0 &&
+                pot.getItem(0).is(BAIT) &&
                 state.getValue(BlockStateProperties.WATERLOGGED)) {
             pot.seconds++;
             if (pot.seconds >= CATCH_SECONDS &&
                     hasEnoughWater(level, pos)) {
                 pot.seconds = 0;
-                int output = pot.findOutput();
-                if (output >= 0) {
-                    pot.removeItem(0, 1);
-                    var stack = pot.getItem(output);
-                    if (stack.isEmpty()) {
-                        //TODO
-                        pot.setItem(output, new ItemStack(Items.COD));
-                    } else {
-                        stack.grow(1);
-                    }
-                }
+                pot.tryCatch(serverLevel, pos);
             }
             pot.setChanged();
         }
@@ -79,15 +78,48 @@ public class CrabPotBlockEntity extends BaseContainerBlockEntity {
         return false;
     }
 
-    private int findOutput() {
+    private void tryCatch(ServerLevel level, BlockPos pos) {
+        boolean junk = level.getRandom().nextInt(100) < JUNK_CHANCE_PERCENT;
+        var table = junk ?
+                LootTables.CRAB_POT_JUNK :
+                CatchManager.getCrabPotTable(level.getBiome(pos));
+        var params = new LootParams.Builder(level)
+                .withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(pos))
+                .withParameter(LootContextParams.TOOL, new ItemStack(AFBlocks.CRAB_POT.get()));
+        var catches = CatchManager.getCatch(params, level, table);
+        if (!catches.isEmpty()) {
+            var caught = catches.getFirst();
+            if (!caught.isEmpty() && caught.getCount() <= getMaxStackSize(caught)) {
+                int output = findOutput(caught);
+                if (output >= 0) {
+                    var stack = getItem(output);
+                    if (stack.isEmpty()) {
+                        setItem(output, caught);
+                    } else {
+                        stack.grow(caught.getCount());
+                    }
+                    if (!junk) {
+                        removeItem(0, 1);
+                    }
+                }
+            }
+        }
+    }
+
+    private int findOutput(ItemStack caught) {
+        int empty = -1;
         for (int i = 1; i < SIZE; i++) {
             var stack = getItem(i);
-            //TODO
-            if (stack.isEmpty() || (stack.is(Items.COD) && stack.getCount() < stack.getMaxStackSize())) {
+            if (stack.isEmpty()) {
+                if (empty < 0) {
+                    empty = i;
+                }
+            } else if (ItemStack.isSameItemSameComponents(stack, caught) &&
+                    stack.getCount() + caught.getCount() <= getMaxStackSize(stack)) {
                 return i;
             }
         }
-        return -1;
+        return empty;
     }
 
     @Override
