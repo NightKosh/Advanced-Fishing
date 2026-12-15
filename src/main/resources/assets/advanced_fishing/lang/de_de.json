@@ -81,6 +81,9 @@
   "item.advanced_fishing.cooked_eel": "Cooked Eel",
   "item.advanced_fishing.cooked_koi": "Cooked Koi",
   "item.advanced_fishing.cooked_jellyfish": "Cooked Jellyfish",
+  "item.advanced_fishing.cooked_shrimp": "Cooked Shrimp",
+  "item.advanced_fishing.cooked_crayfish": "Cooked Crayfish",
+  "item.advanced_fishing.cooked_crab": "Cooked Crab",
 
   "fish_effects.advanced_fishing.poison": "They say this fish is highly poisonous",
   "fish_effects.advanced_fishing.fire": "This fish radiates heat, scorching your hands",
