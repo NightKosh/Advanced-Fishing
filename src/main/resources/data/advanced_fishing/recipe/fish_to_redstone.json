@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "category": "redstone",
+  "group" : "fish_to_ore",
+  "category": "misc",
   "ingredients": [
     "advanced_fishing:charged_bullhead"
   ],

@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
+  "group" : "fish_to_gem",
   "category": "misc",
   "pattern": [
     "ff"
