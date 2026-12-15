@@ -85,6 +85,11 @@ public class ItemFish extends Item {
                     player.giveExperiencePoints(5);
                 }
                 break;
+            case BRIMSTONE_CRAYFISH:
+            case VERMILION_CRAB:
+                entity.addEffect(new MobEffectInstance(MobEffects.POISON, 200, 1));
+                entity.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 200, 1));
+                break;
         }
 
         return super.finishUsingItem(stack, level, entity);
@@ -99,6 +104,8 @@ public class ItemFish extends Item {
             case BLUE_JELLYFISH:
             case GREEN_JELLYFISH:
             case CURSED_KOI:
+            case BRIMSTONE_CRAYFISH:
+            case VERMILION_CRAB:
                 consumer.accept(Component.translatable("fish_effects.advanced_fishing.poison"));
                 break;
             case MAGMA_JELLYFISH:
