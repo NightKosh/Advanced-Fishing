@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "cc",
+    "cc"
+  ],
+  "key": {
+    "c": "advanced_fishing:brimstone_crayfish"
+  },
+  "result": {
+    "id": "minecraft:sulfur",
+    "count": 1
+  }
+}

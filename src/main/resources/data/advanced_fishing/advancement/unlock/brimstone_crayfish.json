@@ -15,6 +15,7 @@
   },
   "rewards": {
     "recipes": [
+      "advanced_fishing:crab_to_sulfur",
       "advanced_fishing:campfire/cooked_brimstone_crayfish",
       "advanced_fishing:smelting/cooked_brimstone_crayfish",
       "advanced_fishing:smoking/cooked_brimstone_crayfish"

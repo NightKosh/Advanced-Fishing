@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "cc",
+    "cc"
+  ],
+  "key": {
+    "c": "advanced_fishing:vermilion_crab"
+  },
+  "result": {
+    "id": "minecraft:cinnabar",
+    "count": 1
+  }
+}

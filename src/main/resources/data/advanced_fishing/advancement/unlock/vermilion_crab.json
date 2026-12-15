@@ -15,6 +15,7 @@
   },
   "rewards": {
     "recipes": [
+      "advanced_fishing:crab_to_cinnabar",
       "advanced_fishing:campfire/cooked_vermilion_crab",
       "advanced_fishing:smelting/cooked_vermilion_crab",
       "advanced_fishing:smoking/cooked_vermilion_crab"
