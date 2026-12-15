@@ -68,7 +68,22 @@ public enum EnumFishType {
     SPOOKYFIN("spookyfin", 1, Rarity.UNCOMMON),
     CURSED_KOI("cursed_koi", 1, Rarity.RARE),
 
-    MAGIKARP("magikarp", 1, 0.05F, Rarity.EPIC);
+    MAGIKARP("magikarp", 1, 0.05F, Rarity.EPIC),
+
+    CRAYFISH("crayfish", 1, 0.05F),
+    BLUE_CRAYFISH("blue_crayfish", 1, 0.05F, Rarity.UNCOMMON),
+    LOBSTER("lobster", 1, 0.05F, Rarity.UNCOMMON),
+    SHRIMP("shrimp", 1, 0.05F),
+    CORAL_CRAB_TUBE("coral_crab_tube", 1, 0.05F, Rarity.RARE),
+    CORAL_CRAB_BRAIN("coral_crab_brain", 1, 0.05F, Rarity.RARE),
+    CORAL_CRAB_BUBBLE("coral_crab_bubble", 1, 0.05F, Rarity.RARE),
+    CORAL_CRAB_FIRE("coral_crab_fire", 1, 0.05F, Rarity.RARE),
+    CORAL_CRAB_HORN("coral_crab_horn", 1, 0.05F, Rarity.RARE),
+    SNOW_CRAB("snow_crab", 1, 0.05F, Rarity.UNCOMMON),
+    KING_CRAB("king_crab", 1, 0.05F, Rarity.RARE),
+    SPIDER_CRAB("spider_crab", 1, 0.05F, Rarity.UNCOMMON),
+    BRIMSTONE_CRAYFISH("brimstone_crayfish", 1, 0.05F, Rarity.UNCOMMON),
+    VERMILION_CRAB("vermilion_crab", 1, 0.05F, Rarity.RARE);
 
     private final String name;
     private final int healAmount;
