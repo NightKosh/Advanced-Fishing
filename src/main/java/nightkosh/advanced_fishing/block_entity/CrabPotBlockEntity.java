@@ -24,7 +24,7 @@ import net.minecraft.world.phys.Vec3;
 import nightkosh.advanced_fishing.core.AFBlockEntities;
 import nightkosh.advanced_fishing.core.AFBlocks;
 import nightkosh.advanced_fishing.core.CatchManager;
-import nightkosh.advanced_fishing.core.LootTables;
+import nightkosh.advanced_fishing.core.AFTLootTables;
 import nightkosh.advanced_fishing.gui.CrabPotMenu;
 
 /**
@@ -81,7 +81,7 @@ public class CrabPotBlockEntity extends BaseContainerBlockEntity {
     private void tryCatch(ServerLevel level, BlockPos pos) {
         boolean junk = level.getRandom().nextInt(100) < JUNK_CHANCE_PERCENT;
         var table = junk ?
-                LootTables.CRAB_POT_JUNK :
+                AFTLootTables.CRAB_POT_JUNK :
                 CatchManager.getCrabPotTable(level.getBiome(pos));
         var params = new LootParams.Builder(level)
                 .withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(pos))

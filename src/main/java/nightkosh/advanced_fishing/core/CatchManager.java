@@ -152,7 +152,7 @@ public class CatchManager implements ICatchManager {
             if (AFConfig.DEBUG_MODE.get()) {
                 LOGGER.info("Going to catch junk");
             }
-            return getCatch(lootBuilder, level, LootTables.FISHING_JUNK);
+            return getCatch(lootBuilder, level, AFTLootTables.FISHING_JUNK);
         } else if (chance < 95) {
             List<ItemStack> list = new ArrayList<>();
             if (isInCave(level, pos) && getChance(level.getRandom(), luck) >= 30) {
@@ -160,17 +160,17 @@ public class CatchManager implements ICatchManager {
                     LOGGER.info("Fishing in cave at depth {}", pos.getY());
                 }
                 if (pos.getY() < -30) {
-                    list.addAll(getCatch(lootBuilder, level, LootTables.FISHING_CAVE__30));
+                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE__30));
                 } else if (pos.getY() < -10) {
-                    list.addAll(getCatch(lootBuilder, level, LootTables.FISHING_CAVE__10));
+                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE__10));
                 } else if (pos.getY() < 15) {
-                    list.addAll(getCatch(lootBuilder, level, LootTables.FISHING_CAVE_15));
+                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE_15));
                 } else if (pos.getY() < 30) {
-                    list.addAll(getCatch(lootBuilder, level, LootTables.FISHING_CAVE_30));
+                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE_30));
                 } else if (pos.getY() < 50) {
-                    list.addAll(getCatch(lootBuilder, level, LootTables.FISHING_CAVE_50));
+                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE_50));
                 } else {
-                    list.addAll(getCatch(lootBuilder, level, LootTables.FISHING_CAVE));
+                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE));
                 }
             } else {
                 var biomeHolder = level.getBiome(pos);
@@ -191,13 +191,13 @@ public class CatchManager implements ICatchManager {
                 if (AFConfig.DEBUG_MODE.get()) {
                     LOGGER.info("No specific catch! Trying to get default catch.");
                 }
-                list = getCatch(lootBuilder, level, LootTables.FISHING);
+                list = getCatch(lootBuilder, level, AFTLootTables.FISHING);
 
                 if (list.isEmpty()) {
                     if (AFConfig.DEBUG_MODE.get()) {
                         LOGGER.info("No catch again! Trying to get vanilla catch.");
                     }
-                    list = getCatch(lootBuilder, level, LootTables.FISHING_VANILLA);
+                    list = getCatch(lootBuilder, level, AFTLootTables.FISHING_VANILLA);
                 }
             }
 
@@ -206,7 +206,7 @@ public class CatchManager implements ICatchManager {
             if (AFConfig.DEBUG_MODE.get()) {
                 LOGGER.info("Going to catch treasure");
             }
-            return getCatch(lootBuilder, level, LootTables.FISHING_TREASURE);
+            return getCatch(lootBuilder, level, AFTLootTables.FISHING_TREASURE);
         }
     }
 
@@ -219,42 +219,42 @@ public class CatchManager implements ICatchManager {
 
     public static List<ItemStack> getOceanCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
         if (biomeHolder.is(BiomeTags.IS_DEEP_OCEAN)) {
-            return getCatch(lootBuilder, level, LootTables.FISHING_OCEAN_DEEP);
+            return getCatch(lootBuilder, level, AFTLootTables.FISHING_OCEAN_DEEP);
         } else {
-            return getCatch(lootBuilder, level, LootTables.FISHING_OCEAN);
+            return getCatch(lootBuilder, level, AFTLootTables.FISHING_OCEAN);
         }
     }
 
     public static List<ItemStack> getBeachCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_OCEAN);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_OCEAN);
     }
 
     public static List<ItemStack> getEndCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_END);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_END);
     }
 
     public static List<ItemStack> getSandyCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_SANDY);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_SANDY);
     }
 
     public static List<ItemStack> getSnowyCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_SNOWY);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_SNOWY);
     }
 
     public static List<ItemStack> getSwampCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_SWAMP);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_SWAMP);
     }
 
     public static List<ItemStack> getJungleCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_JUNGLE);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_JUNGLE);
     }
 
     public static List<ItemStack> getMushroomCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_MUSHROOM);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_MUSHROOM);
     }
 
     public static List<ItemStack> getDeadCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_DEAD);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_DEAD);
     }
 
     public static List<ItemStack> getLavaCatch(LootParams.Builder lootBuilder, Level level, BlockPos pos, float luck) {
@@ -282,31 +282,31 @@ public class CatchManager implements ICatchManager {
                     if (AFConfig.DEBUG_MODE.get()) {
                         LOGGER.info("No specific catch! Trying to get default catch.");
                     }
-                    list = getCatch(lootBuilder, level, LootTables.FISHING_NETHER);
+                    list = getCatch(lootBuilder, level, AFTLootTables.FISHING_NETHER);
                 }
                 return list;
             } else {
-                return getCatch(lootBuilder, level, LootTables.FISHING_NETHER_TREASURE);
+                return getCatch(lootBuilder, level, AFTLootTables.FISHING_NETHER_TREASURE);
             }
         } else {
-            return getCatch(lootBuilder, level, LootTables.FISHING_LAVA);
+            return getCatch(lootBuilder, level, AFTLootTables.FISHING_LAVA);
         }
     }
 
     public static List<ItemStack> getBasaltDeltas(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_NETHER_BASALT_DELTAS);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_NETHER_BASALT_DELTAS);
     }
 
     public static List<ItemStack> getNetherForests(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_NETHER_FORESTS);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_NETHER_FORESTS);
     }
 
     public static List<ItemStack> getNetherWastes(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_NETHER_WASTES);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_NETHER_WASTES);
     }
 
     public static List<ItemStack> getNetherSoulSandValley(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
-        return getCatch(lootBuilder, level, LootTables.FISHING_NETHER_SOUL_SAND_VALLEY);
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_NETHER_SOUL_SAND_VALLEY);
     }
 
     public static List<ItemStack> getCatch(LootParams.Builder lootBuilder, Level level, Identifier lootTableRes) {
@@ -340,27 +340,27 @@ public class CatchManager implements ICatchManager {
 
     public static Identifier getCrabPotTable(Holder<Biome> biome) {
         if (biome.is(Biomes.SULFUR_CAVES)) {
-            return LootTables.CRAB_POT_SULFUR_CAVES;
+            return AFTLootTables.CRAB_POT_SULFUR_CAVES;
         }
         if (biome.is(Biomes.ICE_CAVES)) {
-            return LootTables.CRAB_POT_SNOWY_CAVE;
+            return AFTLootTables.CRAB_POT_SNOWY_CAVE;
         }
         if (biome.is(Biomes.SWAMP) || biome.is(Biomes.MANGROVE_SWAMP)) {
-            return LootTables.CRAB_POT_SWAMP;
+            return AFTLootTables.CRAB_POT_SWAMP;
         }
         if (biome.is(BiomeTags.IS_DEEP_OCEAN)) {
-            return LootTables.CRAB_POT_OCEAN_DEEP;
+            return AFTLootTables.CRAB_POT_OCEAN_DEEP;
         }
         if (biome.is(Biomes.WARM_OCEAN)) {
-            return LootTables.CRAB_POT_OCEAN_WARM;
+            return AFTLootTables.CRAB_POT_OCEAN_WARM;
         }
         if (biome.is(Biomes.COLD_OCEAN) || biome.is(Biomes.FROZEN_OCEAN)) {
-            return LootTables.CRAB_POT_OCEAN_COLD;
+            return AFTLootTables.CRAB_POT_OCEAN_COLD;
         }
         if (biome.is(BiomeTags.IS_OCEAN) || biome.is(BiomeTags.IS_BEACH)) {
-            return LootTables.CRAB_POT_OCEAN;
+            return AFTLootTables.CRAB_POT_OCEAN;
         }
-        return LootTables.CRAB_POT_DEFAULT;
+        return AFTLootTables.CRAB_POT_DEFAULT;
     }
 
 }

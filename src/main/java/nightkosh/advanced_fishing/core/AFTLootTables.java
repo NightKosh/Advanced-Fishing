@@ -12,7 +12,7 @@ import static net.minecraft.resources.Identifier.withDefaultNamespace;
  * @author NightKosh
  * @license Lesser GNU Public License v3 (http://www.gnu.org/licenses/lgpl.html)
  */
-public class LootTables {
+public class AFTLootTables {
 
     public static final Identifier FISHING_VANILLA = withDefaultNamespace("gameplay/fishing");
 

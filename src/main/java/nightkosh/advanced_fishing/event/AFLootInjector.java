@@ -9,7 +9,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.LootTableLoadEvent;
 import nightkosh.advanced_fishing.api.ModInfo;
 import nightkosh.advanced_fishing.core.AFConfig;
-import nightkosh.advanced_fishing.core.LootTables;
+import nightkosh.advanced_fishing.core.AFTLootTables;
 
 import static nightkosh.advanced_fishing.ModAdvancedFishing.LOGGER;
 
@@ -31,7 +31,7 @@ public class AFLootInjector {
 
             var holder = event.getRegistries()
                     .lookupOrThrow(Registries.LOOT_TABLE)
-                    .getOrThrow(ResourceKey.create(Registries.LOOT_TABLE, LootTables.INJECT_NETHER_BRIDGE));
+                    .getOrThrow(ResourceKey.create(Registries.LOOT_TABLE, AFTLootTables.INJECT_NETHER_BRIDGE));
 
             event.getTable().addPool(
                     LootPool.lootPool()
