@@ -42,6 +42,10 @@ This mod adds new 43 fishes, blaze fishing rod, luck potion recipe, experience b
     ```
         gradlew build
     ```
+4. Run tests
+    ```
+        gradlew runGameTestServer
+    ```
 
 For more information, look at "minecraft NeoForge" README.txt file (it's not included to this repository) or [this link](https://docs.neoforged.net/)
 

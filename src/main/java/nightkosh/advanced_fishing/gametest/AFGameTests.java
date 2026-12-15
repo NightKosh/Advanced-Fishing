@@ -1,0 +1,54 @@
+package nightkosh.advanced_fishing.gametest;
+
+import net.minecraft.core.registries.Registries;
+import net.minecraft.gametest.framework.FunctionGameTestInstance;
+import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.gametest.framework.TestData;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.event.RegisterGameTestsEvent;
+import net.neoforged.neoforge.registries.RegisterEvent;
+import nightkosh.advanced_fishing.api.ModInfo;
+
+import nightkosh.advanced_fishing.gametest.recipes.RecipeGameTests;
+
+import java.util.Map;
+import java.util.function.Consumer;
+
+/**
+ * Advanced Fishing
+ *
+ * @author NightKosh
+ * @license Lesser GNU Public License v3 (http://www.gnu.org/licenses/lgpl.html)
+ */
+@EventBusSubscriber(modid = ModInfo.ID)
+public final class AFGameTests {
+
+    private static final Map<String, Consumer<GameTestHelper>> TESTS = testsMap();
+
+    private static Map<String, Consumer<GameTestHelper>> testsMap() {
+        var tests = new java.util.HashMap<>(RecipeGameTests.TESTS);
+        tests.put("advancements", AdvancementTests::run);
+        tests.put("resources", ResourceIntegrityTests::run);
+        return Map.copyOf(tests);
+    }
+
+    @SubscribeEvent
+    public static void functions(RegisterEvent event) {
+        event.register(Registries.TEST_FUNCTION, registry -> TESTS.forEach((name, test) ->
+                registry.register(Identifier.fromNamespaceAndPath(ModInfo.ID, name), test)));
+    }
+
+    @SubscribeEvent
+    public static void tests(RegisterGameTestsEvent event) {
+        var environment = event.registerEnvironment(Identifier.fromNamespaceAndPath(ModInfo.ID, "advanced_fishing"));
+        var data = new TestData<>(environment, Identifier.withDefaultNamespace("empty"), 20, 0, true);
+        for (String name : TESTS.keySet()) {
+            var id = Identifier.fromNamespaceAndPath(ModInfo.ID, name);
+            event.registerTest(id, new FunctionGameTestInstance(ResourceKey.create(Registries.TEST_FUNCTION, id), data));
+        }
+    }
+
+}
