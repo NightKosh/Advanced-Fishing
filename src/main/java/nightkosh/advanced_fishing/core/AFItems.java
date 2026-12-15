@@ -105,6 +105,30 @@ public class AFItems {
                             .saturationModifier(0.8F)//4.8
                             .build())));
 
+    public static final DeferredHolder<Item, Item> COOKED_CRAYFISH =
+            ITEMS_REGISTER.register("cooked_crayfish", () -> new Item(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_crayfish")))
+                    .food(new FoodProperties.Builder()
+                            .nutrition(3)
+                            .saturationModifier(0.6F)//3.6
+                            .build())));
+
+    public static final DeferredHolder<Item, Item> COOKED_SHRIMP =
+            ITEMS_REGISTER.register("cooked_shrimp", () -> new Item(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_shrimp")))
+                    .food(new FoodProperties.Builder()
+                            .nutrition(2)
+                            .saturationModifier(0.6F)//2.4
+                            .build())));
+
+    public static final DeferredHolder<Item, Item> COOKED_CRAB =
+            ITEMS_REGISTER.register("cooked_crab", () -> new Item(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_crab")))
+                    .food(new FoodProperties.Builder()
+                            .nutrition(4)
+                            .saturationModifier(0.7F)//5.6
+                            .build())));
+
     public static void register(IEventBus eventBus) {
         ITEMS_REGISTER.register(eventBus);
     }
