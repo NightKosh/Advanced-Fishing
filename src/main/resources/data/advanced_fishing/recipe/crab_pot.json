@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SNS",
+    "N N",
+    "PPP"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "N": "minecraft:string",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "advanced_fishing:crab_pot"
+  }
+}

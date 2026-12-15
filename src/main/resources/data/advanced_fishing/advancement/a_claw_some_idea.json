@@ -1,0 +1,20 @@
+{
+  "parent": "advanced_fishing:feeding_frenzy",
+  "display": {
+    "icon": { "id": "advanced_fishing:crab_pot" },
+    "title": { "translate": "advancement.advanced_fishing.a_claw_some_idea" },
+    "description": { "translate": "advancement.advanced_fishing.a_claw_some_idea.desc" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "crafted_crab_pot": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": ["advanced_fishing:crab_pot"]
+      }
+    }
+  }
+}
