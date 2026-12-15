@@ -49,6 +49,20 @@
     "advanced_fishing:iron_bass",
     "advanced_fishing:amethyst_catfish",
     "advanced_fishing:emerald_salmon",
-    "advanced_fishing:diamond_koi"
+    "advanced_fishing:diamond_koi",
+    "advanced_fishing.crayfish",
+    "advanced_fishing.blue_crayfish",
+    "advanced_fishing.lobster",
+    "advanced_fishing.shrimp",
+    "advanced_fishing.coral_crab_tube",
+    "advanced_fishing.coral_crab_brain",
+    "advanced_fishing.coral_crab_bubble",
+    "advanced_fishing.coral_crab_fire",
+    "advanced_fishing.coral_crab_horn",
+    "advanced_fishing.snow_crab",
+    "advanced_fishing.king_crab",
+    "advanced_fishing.spider_crab",
+    "advanced_fishing.brimstone_crayfish",
+    "advanced_fishing.vermilion_crab"
   ]
 }
