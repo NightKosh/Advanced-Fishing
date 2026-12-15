@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "group": "cooked_crayfish",
+  "category": "food",
+  "ingredient": "advanced_fishing:crayfish",
+  "result": {
+    "id": "advanced_fishing:cooked_crayfish",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

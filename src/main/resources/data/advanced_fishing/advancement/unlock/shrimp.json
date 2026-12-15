@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "has_my_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:shrimp"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "advanced_fishing:campfire/cooked_shrimp",
+      "advanced_fishing:smelting/cooked_shrimp",
+      "advanced_fishing:smoking/cooked_shrimp"
+    ]
+  }
+}

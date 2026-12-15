@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "group": "cooked_crab",
+  "category": "food",
+  "ingredient": "advanced_fishing:snow_crab",
+  "result": {
+    "id": "advanced_fishing:cooked_crab",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

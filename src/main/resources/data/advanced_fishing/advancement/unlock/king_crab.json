@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "has_my_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:king_crab"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "advanced_fishing:campfire/cooked_king_crab",
+      "advanced_fishing:smelting/cooked_king_crab",
+      "advanced_fishing:smoking/cooked_king_crab"
+    ]
+  }
+}

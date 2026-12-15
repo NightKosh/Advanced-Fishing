@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "has_my_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:coral_crab_horn"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "advanced_fishing:campfire/cooked_coral_crab_horn",
+      "advanced_fishing:smelting/cooked_coral_crab_horn",
+      "advanced_fishing:smoking/cooked_coral_crab_horn"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "group": "cooked_shrimp",
+  "category": "food",
+  "ingredient": "advanced_fishing:shrimp",
+  "result": {
+    "id": "advanced_fishing:cooked_shrimp",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

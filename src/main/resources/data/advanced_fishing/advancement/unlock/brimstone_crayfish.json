@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "has_my_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:brimstone_crayfish"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "advanced_fishing:campfire/cooked_brimstone_crayfish",
+      "advanced_fishing:smelting/cooked_brimstone_crayfish",
+      "advanced_fishing:smoking/cooked_brimstone_crayfish"
+    ]
+  }
+}

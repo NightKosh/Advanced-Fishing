@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "group": "cooked_crayfish",
+  "category": "food",
+  "ingredient": "advanced_fishing:blue_crayfish",
+  "result": {
+    "id": "advanced_fishing:cooked_crayfish",
+    "count": 2
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "has_my_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:spider_crab"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "advanced_fishing:campfire/cooked_spider_crab",
+      "advanced_fishing:smelting/cooked_spider_crab",
+      "advanced_fishing:smoking/cooked_spider_crab"
+    ]
+  }
+}
