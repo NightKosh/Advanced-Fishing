@@ -97,6 +97,14 @@ public class AFItems {
                             .saturationModifier(2F)//16
                             .build())));
 
+    public static final DeferredHolder<Item, Item> COOKED_PLAICE =
+            ITEMS_REGISTER.register("cooked_plaice", () -> new Item(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_plaice")))
+                    .food(new FoodProperties.Builder()
+                            .nutrition(7)
+                            .saturationModifier(0.8F)//11.2
+                            .build())));
+
     public static final DeferredHolder<Item, Item> COOKED_ANGLER_FISH =
             ITEMS_REGISTER.register("cooked_angler_fish", () -> new Item(new Item.Properties()
                     .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_angler_fish")))
