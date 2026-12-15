@@ -7,13 +7,18 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "advanced_fishing:shrimp",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
           "name": "advanced_fishing:snow_crab",
-          "weight": 60
+          "weight": 35
         },
         {
           "type": "minecraft:item",
           "name": "advanced_fishing:king_crab",
-          "weight": 30
+          "weight": 10
         },
         {
           "type": "minecraft:item",
