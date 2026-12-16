@@ -40,6 +40,12 @@ public final class AFGameTests {
         tests.put("cave_fishing", CaveFishingTests::run);
         tests.put("resources", ResourceIntegrityTests::run);
         tests.put("nether_fortress_loot", NetherFortressLootTests::run);
+        tests.put("fishing_dynamite_water", FishingDynamiteTests::water);
+        tests.put("fishing_dynamite_flowing_water", FishingDynamiteTests::flowingWater);
+        tests.put("fishing_dynamite_lava", FishingDynamiteTests::lava);
+        tests.put("fishing_dynamite_block", FishingDynamiteTests::block);
+        tests.put("fishing_dynamite_entity", FishingDynamiteTests::entity);
+        tests.put("fishing_dynamite_advancement", FishingDynamiteTests::advancement);
         tests.put("crab_pot_on_hopper", CrabPotTests::placeOnHopper);
         tests.put("crab_pot_water", CrabPotTests::water);
         tests.put("crab_pot_bait", CrabPotTests::bait);
