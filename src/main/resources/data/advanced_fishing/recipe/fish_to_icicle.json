@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "group" : "fish_to_spike",
   "category": "misc",
   "ingredients": [
     "advanced_fishing:frostspine"
