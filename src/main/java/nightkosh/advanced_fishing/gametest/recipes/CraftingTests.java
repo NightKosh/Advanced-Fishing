@@ -70,6 +70,8 @@ final class CraftingTests {
                 "advanced_fishing:squid");
         craft(helper, "fish_to_glow_ink_sac", "minecraft:glow_ink_sac", 1, 1,
                 "advanced_fishing:squid_glow");
+        craft(helper, "fish_to_phantom_membrane", "minecraft:phantom_membrane", 1, 1,
+                "advanced_fishing:ray_phantom");
         craft(helper, "fish_to_iron", "minecraft:raw_iron", 1, 1,
                 "advanced_fishing:iron_bass");
         craft(helper, "fish_to_lava", "minecraft:lava_bucket", 1, 2,

@@ -151,7 +151,6 @@ public class ItemFish extends Item {
                 fishType == EnumFishType.AMETHYST_CATFISH ||
                 fishType == EnumFishType.EMERALD_SALMON ||
                 fishType == EnumFishType.DIAMOND_KOI ||
-                fishType == EnumFishType.SPECULAR_SNAPPER ||
                 fishType == EnumFishType.CAVE_TROUT ||
 
                 fishType == EnumFishType.FLAREFIN_KOI ||
@@ -161,6 +160,10 @@ public class ItemFish extends Item {
                 fishType == EnumFishType.CHORUS_KOI ||
 
                 fishType == EnumFishType.CURSED_KOI ||
+
+                fishType == EnumFishType.GLOW_SQUID ||
+                fishType == EnumFishType.SPECULAR_SNAPPER ||
+                fishType == EnumFishType.RAY_PHANTOM ||
 
                 fishType == EnumFishType.MAGIKARP;
     }
