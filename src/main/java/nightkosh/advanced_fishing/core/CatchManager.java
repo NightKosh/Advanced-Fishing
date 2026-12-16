@@ -33,6 +33,8 @@ import static nightkosh.advanced_fishing.ModAdvancedFishing.LOGGER;
  */
 public class CatchManager implements ICatchManager {
 
+    public enum WaterCatchType { JUNK, FISH, TREASURE }
+
     public static final CatchManager INSTANCE = new CatchManager();
     private static final int BASE_TREASURE_CHANCE = 3;
     private static final int BASE_WATER_JUNK_CHANCE = 20;
@@ -149,64 +151,71 @@ public class CatchManager implements ICatchManager {
     }
 
     public static List<ItemStack> getWaterCatch(LootParams.Builder lootBuilder, Level level, BlockPos pos, float luck, boolean withJunk) {
-        int roll = level.getRandom().nextInt(100);
-        int luckLevel = Math.round(luck);
-        int junkChance = Math.clamp(BASE_WATER_JUNK_CHANCE - luckLevel * WATER_JUNK_REDUCTION_PER_LUCK,
-                0, MAX_WATER_JUNK_CHANCE);
-        int treasureChance = BASE_TREASURE_CHANCE + luckLevel;
-
+        var type = getWaterCatchType(level.getRandom().nextInt(100), luck, withJunk);
         if (AFConfig.DEBUG_MODE.get()) {
-            LOGGER.info("Get fishing catch from water");
+            LOGGER.info("Get fishing catch from water: {}", type);
         }
+        return switch (type) {
+            case JUNK -> getCatch(lootBuilder, level, AFTLootTables.FISHING_JUNK);
+            case TREASURE -> getCatch(lootBuilder, level, AFTLootTables.FISHING_TREASURE);
+            case FISH -> getWaterFish(lootBuilder, level, level.getBiome(pos), pos.getY(), luck);
+        };
+    }
 
+    public static WaterCatchType getWaterCatchType(int roll, float luck, boolean withJunk) {
+        int luckLevel = Math.round(luck);
+        int junkChance = Math.clamp(
+                BASE_WATER_JUNK_CHANCE - luckLevel * WATER_JUNK_REDUCTION_PER_LUCK,
+                0, MAX_WATER_JUNK_CHANCE);
         if (withJunk && roll < junkChance) {
+            return WaterCatchType.JUNK;
+        }
+        return roll < 100 - (BASE_TREASURE_CHANCE + luckLevel) ?
+                WaterCatchType.FISH :
+                WaterCatchType.TREASURE;
+    }
+
+    public static List<ItemStack> getWaterFish(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder,
+                                                int y, float luck) {
+        List<ItemStack> list = new ArrayList<>();
+        if (isInDefaultCave(biomeHolder, y)) {
+            var caveTable = getCaveTable(y);
             if (AFConfig.DEBUG_MODE.get()) {
-                LOGGER.info("Going to catch junk");
+                LOGGER.info("Fishing at Y {} using {}", y, caveTable);
             }
-            return getCatch(lootBuilder, level, AFTLootTables.FISHING_JUNK);
-        } else if (roll < 100 - treasureChance) {
-            List<ItemStack> list = new ArrayList<>();
-            var biomeHolder = level.getBiome(pos);
-            if (isInDefaultCave(biomeHolder, pos.getY())) {
-                var caveTable = getCaveTable(pos.getY());
-                if (AFConfig.DEBUG_MODE.get()) {
-                    LOGGER.info("Fishing at Y {} using {}", pos.getY(), caveTable);
-                }
-                list.addAll(getCatch(lootBuilder, level, caveTable));
-            } else {
-                if (AFConfig.DEBUG_MODE.get()) {
-                    LOGGER.info("Fishing in " + getBiomeRes(biomeHolder));
-                }
-
-                for (var condition : CATCH_WATER.keySet()) {
-                    if (condition.shouldGetCatch(biomeHolder)) {
-                        list.addAll(CATCH_WATER.get(condition).getCatch(lootBuilder, level, biomeHolder, luck));
-                    }
-                }
-            }
-
-            // in case of unsupported biomes or other problems get default catch
-            if (list.isEmpty()) {
-                if (AFConfig.DEBUG_MODE.get()) {
-                    LOGGER.info("No specific catch! Trying to get default catch.");
-                }
-                list = getCatch(lootBuilder, level, AFTLootTables.FISHING);
-
-                if (list.isEmpty()) {
-                    if (AFConfig.DEBUG_MODE.get()) {
-                        LOGGER.info("No catch again! Trying to get vanilla catch.");
-                    }
-                    list = getCatch(lootBuilder, level, AFTLootTables.FISHING_VANILLA);
-                }
-            }
-
-            return list;
+            list.addAll(getCatch(lootBuilder, level, caveTable));
         } else {
             if (AFConfig.DEBUG_MODE.get()) {
-                LOGGER.info("Going to catch treasure");
+                LOGGER.info("Fishing in " + getBiomeRes(biomeHolder));
             }
-            return getCatch(lootBuilder, level, AFTLootTables.FISHING_TREASURE);
+
+            for (var condition : CATCH_WATER.keySet()) {
+                if (condition.shouldGetCatch(biomeHolder)) {
+                    list.addAll(CATCH_WATER.get(condition).getCatch(lootBuilder, level, biomeHolder, luck));
+                }
+            }
         }
+
+        // in case of unsupported biomes or other problems get default catch
+        if (list.isEmpty()) {
+            if (AFConfig.DEBUG_MODE.get()) {
+                LOGGER.info("No specific catch! Trying to get default catch.");
+            }
+            return getFishOrVanilla(lootBuilder, level, AFTLootTables.FISHING);
+        }
+
+        return list;
+    }
+
+    public static List<ItemStack> getFishOrVanilla(LootParams.Builder lootBuilder, Level level, Identifier table) {
+        var fish = getCatch(lootBuilder, level, table);
+        if (fish.isEmpty()) {
+            if (AFConfig.DEBUG_MODE.get()) {
+                LOGGER.info("No catch from {}. Trying to get vanilla catch.", table);
+            }
+            return getCatch(lootBuilder, level, AFTLootTables.FISHING_VANILLA);
+        }
+        return fish;
     }
 
     public static boolean isInDefaultCave(Holder<Biome> biome, int y) {
@@ -289,15 +298,17 @@ public class CatchManager implements ICatchManager {
     }
 
     public static List<ItemStack> getLavaCatch(LootParams.Builder lootBuilder, Level level, BlockPos pos, float luck) {
-        var biomeHolder = level.getBiome(pos);
+        return getLavaCatch(lootBuilder, level, level.getBiome(pos), luck, level.getRandom());
+    }
 
+    public static List<ItemStack> getLavaCatch(
+            LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck, RandomSource random) {
         if (AFConfig.DEBUG_MODE.get()) {
             LOGGER.info("Get fishing catch from lava, fishing in " + getBiomeRes(biomeHolder));
         }
 
         if (biomeHolder.is(BiomeTags.IS_NETHER)) {
-            int chance = getChance(level.getRandom(), luck);
-            if (chance < 100 - BASE_TREASURE_CHANCE) {
+            if (!isNetherTreasure(random, luck)) {
                 List<ItemStack> list = new ArrayList<>();
                 if (AFConfig.DEBUG_MODE.get()) {
                     LOGGER.info("Fishing in " + getBiomeRes(biomeHolder));
@@ -361,6 +372,10 @@ public class CatchManager implements ICatchManager {
         return biomeHolder.unwrapKey()
                 .map(ResourceKey::identifier)
                 .orElse(null);
+    }
+
+    public static boolean isNetherTreasure(RandomSource random, float luck) {
+        return getChance(random, luck) >= 100 - BASE_TREASURE_CHANCE;
     }
 
     public static int getChance(RandomSource random, float luck) {

@@ -17,6 +17,9 @@ import nightkosh.advanced_fishing.gametest.enchantments.FalseBiteTests;
 import nightkosh.advanced_fishing.gametest.enchantments.MisfortuneTests;
 import nightkosh.advanced_fishing.gametest.enchantments.ScorchingLineTests;
 import nightkosh.advanced_fishing.gametest.enchantments.StillWatersTests;
+import nightkosh.advanced_fishing.gametest.fishing.FishingLootTableTests;
+import nightkosh.advanced_fishing.gametest.fishing.FishingLuckTests;
+import nightkosh.advanced_fishing.gametest.fishing.LavaFishingTests;
 import nightkosh.advanced_fishing.gametest.recipes.RecipeGameTests;
 
 import java.util.HashMap;
@@ -38,6 +41,14 @@ public final class AFGameTests {
         var tests = new HashMap<>(RecipeGameTests.TESTS);
         tests.put("advancements", AdvancementTests::run);
         tests.put("cave_fishing", CaveFishingTests::run);
+        tests.put("fishing_luck", FishingLuckTests::run);
+        tests.put("fishing_tier_weights", FishingLootTableTests::tiers);
+        tests.put("fishing_cave_weights", FishingLootTableTests::caves);
+        tests.put("water_fishing", WaterFishingTests::biomes);
+        tests.put("fishing_fallback", WaterFishingTests::fallback);
+        tests.put("lava_fishing", LavaFishingTests::biomes);
+        tests.put("lava_treasure", LavaFishingTests::overworldTreasure);
+        tests.put("nether_treasure", LavaFishingTests::netherTreasure);
         tests.put("resources", ResourceIntegrityTests::run);
         tests.put("nether_fortress_loot", NetherFortressLootTests::run);
         tests.put("chum_bucket_uses", ChumTests::bucketUses);
