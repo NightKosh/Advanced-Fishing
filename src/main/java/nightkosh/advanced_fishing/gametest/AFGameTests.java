@@ -35,6 +35,7 @@ public final class AFGameTests {
         var tests = new HashMap<>(RecipeGameTests.TESTS);
         tests.put("advancements", AdvancementTests::run);
         tests.put("resources", ResourceIntegrityTests::run);
+        tests.put("crab_pot_on_hopper", CrabPotTests::placeOnHopper);
         tests.put("still_waters", StillWatersTests::run);
         tests.put("misfortune", MisfortuneTests::run);
         return Map.copyOf(tests);

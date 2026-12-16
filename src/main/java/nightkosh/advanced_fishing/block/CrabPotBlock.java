@@ -104,7 +104,8 @@ public class CrabPotBlock extends BaseEntityBlock implements SimpleWaterloggedBl
 
     @Override
     protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
-        return Block.canSupportCenter(level, pos.below(), Direction.UP);
+        var below = pos.below();
+        return level.getBlockState(below).is(Blocks.HOPPER) || Block.canSupportCenter(level, below, Direction.UP);
     }
 
     @Override
