@@ -8,22 +8,12 @@
         {
           "type": "minecraft:item",
           "name": "advanced_fishing:coal_crucian",
-          "weight": 30
+          "weight": 40
         },
         {
           "type": "minecraft:item",
           "name": "advanced_fishing:iron_bass",
-          "weight": 50
-        },
-        {
-          "type": "minecraft:item",
-          "name": "advanced_fishing:specular_snapper",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
-          "name": "advanced_fishing:cave_trout",
-          "weight": 10
+          "weight": 60
         }
       ]
     }
