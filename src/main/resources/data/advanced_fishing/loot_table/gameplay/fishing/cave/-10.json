@@ -22,13 +22,8 @@
         },
         {
           "type": "minecraft:item",
-          "name": "advanced_fishing:specular_snapper",
-          "weight": 7
-        },
-        {
-          "type": "minecraft:item",
           "name": "advanced_fishing:cave_trout",
-          "weight": 7
+          "weight": 14
         }
       ]
     }
