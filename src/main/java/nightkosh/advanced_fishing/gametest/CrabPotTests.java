@@ -33,5 +33,5 @@ final class CrabPotTests {
         helper.assertBlockNotPresent(pot, pos);
         helper.succeed();
     }
-    
+
 }
