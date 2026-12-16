@@ -6,7 +6,7 @@ This mod adds new 43 fishes, blaze fishing rod, luck potion recipe, experience b
 
 ## Potion recipes
 
-![luck_potion](https://user-images.githubusercontent.com/4181327/45934183-23714380-bfa3-11e8-8d02-37cb78e65472.png)
+![luck_potion](https://github.com/user-attachments/assets/756591be-1ade-4509-8075-3d4dae9ab025)
 
 
 ## Crafting recipes
