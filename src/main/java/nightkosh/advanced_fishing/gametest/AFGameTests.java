@@ -39,6 +39,7 @@ public final class AFGameTests {
         tests.put("advancements", AdvancementTests::run);
         tests.put("cave_fishing", CaveFishingTests::run);
         tests.put("resources", ResourceIntegrityTests::run);
+        tests.put("nether_fortress_loot", NetherFortressLootTests::run);
         tests.put("crab_pot_on_hopper", CrabPotTests::placeOnHopper);
         tests.put("crab_pot_water", CrabPotTests::water);
         tests.put("crab_pot_bait", CrabPotTests::bait);
