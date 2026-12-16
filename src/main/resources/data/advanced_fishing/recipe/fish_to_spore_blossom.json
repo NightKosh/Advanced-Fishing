@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced_fishing:ray_bloomtail"
+  ],
+  "result": {
+    "id": "minecraft:spore_blossom",
+    "count": 1
+  }
+}

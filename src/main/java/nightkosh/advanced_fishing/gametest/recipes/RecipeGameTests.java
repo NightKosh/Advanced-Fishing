@@ -74,6 +74,8 @@ public final class RecipeGameTests {
                 new Dish("advanced_fishing:diamond_koi", "advanced_fishing:cooked_koi", 1),
                 new Dish("advanced_fishing:dripstone_pufferfish", "advanced_fishing:cooked_pufferfish", 1),
                 new Dish("advanced_fishing:sulfurspine", "advanced_fishing:cooked_pufferfish", 1),
+                new Dish("advanced_fishing:mossy_eel", "advanced_fishing:cooked_eel", 1),
+                new Dish("advanced_fishing:ray_bloomtail", "advanced_fishing:cooked_ray", 1),
                 new Dish("advanced_fishing:emerald_salmon", "minecraft:cooked_salmon", 1),
                 new Dish("advanced_fishing:geyser_salmon", "minecraft:cooked_salmon", 1),
                 new Dish("advanced_fishing:ender_shad", "minecraft:cooked_cod", 1),

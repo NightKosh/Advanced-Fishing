@@ -71,6 +71,8 @@ final class AdvancementTests {
         receive("armored_cod", "deep_caverns", "root");
         receive("dripstone_pufferfish", "deep_caverns", "root");
         receive("sulfurspine", "deep_caverns", "root");
+        receive("mossy_eel", "deep_caverns", "root");
+        receive("ray_bloomtail", "deep_caverns", "root");
         receive("geyser_salmon", "deep_caverns", "root");
         receive("ender_shad", "beyond_the_void", "root");
         receive("explosive_crucian", "root", "somethings_hissing", "the_local_catch");

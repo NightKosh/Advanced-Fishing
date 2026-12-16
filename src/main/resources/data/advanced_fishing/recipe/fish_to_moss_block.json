@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced_fishing:mossy_eel"
+  ],
+  "result": {
+    "id": "minecraft:moss_block",
+    "count": 1
+  }
+}

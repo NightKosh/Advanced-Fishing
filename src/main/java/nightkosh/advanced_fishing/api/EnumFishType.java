@@ -71,6 +71,9 @@ public enum EnumFishType {
     SCULK_ANGLER_FISH("angler_fish_sculk", 1, Rarity.RARE),
     RAY_PHANTOM("ray_phantom", 1, Rarity.RARE),
 
+    MOSSY_EEL("mossy_eel", 2, Rarity.UNCOMMON),
+    RAY_BLOOMTAIL("ray_bloomtail", 1, Rarity.RARE),
+
     GEYSER_SALMON("geyser_salmon", 1, Rarity.UNCOMMON),
     SULFURSPINE("sulfurspine", 1, Rarity.RARE),
 

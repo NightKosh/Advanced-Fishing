@@ -60,6 +60,10 @@ final class CraftingTests {
                 "advanced_fishing:dripstone_pufferfish");
         craft(helper, "fish_to_sulfur_spike", "minecraft:sulfur_spike", 4, 1,
                 "advanced_fishing:sulfurspine");
+        craft(helper, "fish_to_moss_block", "minecraft:moss_block", 1, 1,
+                "advanced_fishing:mossy_eel");
+        craft(helper, "fish_to_spore_blossom", "minecraft:spore_blossom", 1, 1,
+                "advanced_fishing:ray_bloomtail");
         craft(helper, "fish_to_magma_block", "minecraft:magma_block", 1, 2,
                 "advanced_fishing:geyser_salmon", "advanced_fishing:geyser_salmon");
         craft(helper, "fish_to_end_stone", "minecraft:end_stone", 1, 1,

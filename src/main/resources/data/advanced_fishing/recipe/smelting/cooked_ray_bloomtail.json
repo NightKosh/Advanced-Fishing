@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "group" : "cooked_ray",
+  "category": "food",
+  "ingredient": "advanced_fishing:ray_bloomtail",
+  "result": {
+    "id": "advanced_fishing:cooked_ray"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}
