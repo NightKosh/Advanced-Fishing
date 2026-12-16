@@ -72,6 +72,8 @@ public enum EnumFishType {
     SCULK_ANGLER_FISH("angler_fish_sculk", 1, Rarity.RARE),
     RAY_PHANTOM("ray_phantom", 1, Rarity.RARE),
 
+    GEYSER_SALMON("geyser_salmon", 1, Rarity.UNCOMMON),
+
     MAGIKARP("magikarp", 1, 0.05F, Rarity.EPIC),
 
     CRAYFISH("crayfish", 1, 0.05F),

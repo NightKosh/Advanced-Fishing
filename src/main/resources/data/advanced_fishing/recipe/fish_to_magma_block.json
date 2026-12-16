@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ff"
+  ],
+  "key": {
+    "f": "advanced_fishing:geyser_salmon"
+  },
+  "result": {
+    "id": "minecraft:magma_block"
+  }
+}

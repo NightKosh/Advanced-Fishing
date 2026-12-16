@@ -51,6 +51,7 @@ public class CatchManager implements ICatchManager {
         CATCH_WATER.put(h -> h.is(BiomeTags.IS_BEACH), CatchManager::getBeachCatch);
         CATCH_WATER.put(h -> h.is(BiomeTags.IS_END), CatchManager::getEndCatch);
         CATCH_WATER.put(h -> h.is(Biomes.DEEP_DARK), CatchManager::getDeepDarkCatch);
+        CATCH_WATER.put(h -> h.is(Biomes.SULFUR_CAVES), CatchManager::getSulfurCavesCatch);
         CATCH_WATER.put(h -> {
             return h.is(Biomes.DESERT)
                     || h.is(Biomes.BADLANDS)
@@ -233,6 +234,10 @@ public class CatchManager implements ICatchManager {
 
     public static List<ItemStack> getBeachCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
         return getCatch(lootBuilder, level, AFTLootTables.FISHING_OCEAN);
+    }
+
+    public static List<ItemStack> getSulfurCavesCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_SULFUR_CAVES);
     }
 
     public static List<ItemStack> getDeepDarkCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {

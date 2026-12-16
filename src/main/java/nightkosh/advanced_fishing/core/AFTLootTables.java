@@ -36,6 +36,7 @@ public class AFTLootTables {
 
     public static final Identifier FISHING_END = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/end/fishing");
     public static final Identifier FISHING_DEEP_DARK = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/deep_dark/fishing");
+    public static final Identifier FISHING_SULFUR_CAVES = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/sulfur_caves/fishing");
 
     public static final Identifier FISHING_MUSHROOM = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/mushroom/fishing");
 
