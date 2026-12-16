@@ -2,16 +2,21 @@
 
 This mod adds new 43 fishes, blaze fishing rod, luck potion recipe, experience bottle recipe and overrides fishing mechanics. All new and vanilla fishes can be caught only in own types of biomes, dimensions and liquids.
 
-![advanced_fishing](https://user-images.githubusercontent.com/4181327/46245962-92192b80-c3ff-11e8-9f61-02d8ef7eb9e7.png)
+![advanced_fishing](https://github.com/user-attachments/assets/daff63c8-1043-4679-8103-b3d3341e8539)
 
-## Luck potion recipe
+## Potion recipes
 
 ![luck_potion](https://user-images.githubusercontent.com/4181327/45934183-23714380-bfa3-11e8-8d02-37cb78e65472.png)
 
 
 ## Crafting recipes
 
-![fish_recipes](https://user-images.githubusercontent.com/4181327/46245968-9fceb100-c3ff-11e8-956b-ad451c2c9eb8.png)
+![fish_recipes](https://github.com/user-attachments/assets/86962ad6-e753-4bc2-abff-e0d596bdc37f)
+![fish_recipes](https://github.com/user-attachments/assets/f97f0c2a-d386-4a5b-aaae-fdb2e8f8bbb2)
+![fish_recipes](https://github.com/user-attachments/assets/2419ba93-bf8b-467d-9bda-85cde5995472)
+![fish_recipes](https://github.com/user-attachments/assets/f262f5ad-c80c-44ff-8ea3-fe064e3fee93)
+![fish_recipes](https://github.com/user-attachments/assets/44d1e20e-2d96-4418-a18d-3298fd1676e8)
+![fish_recipes](https://github.com/user-attachments/assets/9e011d79-fc0e-4ffa-b091-4f0b84f51ffd)
 
 
 ## Minecraft versions
