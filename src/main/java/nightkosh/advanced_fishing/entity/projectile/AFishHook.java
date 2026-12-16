@@ -20,7 +20,6 @@ import net.minecraft.world.entity.projectile.FishingHook;
 import net.minecraft.world.item.FishingRodItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.item.slot.SlotCollection;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
@@ -68,7 +67,8 @@ public abstract class AFishHook extends FishingHook {
                      int additionalLuck, int additionalLureSpeed, ItemStack fishingPole) {
         super(entityType, level, 0, 0);
         this.luck = AFEnchantmentHelper.getLuckBonus(level, fishingPole, player) + additionalLuck;
-        this.lureSpeed = (int) (EnchantmentHelper.getFishingTimeReduction(level, fishingPole, player)) * 20 + additionalLureSpeed * 100;
+        this.lureSpeed = AFEnchantmentHelper.getFishingTimeReductionTicks(level, fishingPole, player)
+                + additionalLureSpeed * 100;
         if (AFConfig.DEBUG_MODE.get()) {
             LOGGER.info("Fishing hook created with next params:");
             LOGGER.info("Additional luck {}, additional speed {}", additionalLuck, additionalLureSpeed * 100);
@@ -375,9 +375,9 @@ public abstract class AFishHook extends FishingHook {
                     this.blockPosition().getZ() + 3
             ));
             boolean hasChum = chums != null && !chums.isEmpty();
-            this.lureSpeed = Math.max(lureSpeed, hasChum ? 300 : 0);
-
             if (hasChum) {
+                // Chum offsets a net penalty but does not stack with positive lure speed.
+                this.lureSpeed = lureSpeed < 0 ? lureSpeed + 300 : Math.max(lureSpeed, 300);
                 if (AFConfig.DEBUG_MODE.get()) {
                     LOGGER.info("Has chum, new lure speed {}", this.lureSpeed);
                 }

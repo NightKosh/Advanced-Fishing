@@ -36,4 +36,7 @@ public class AFEnchantments {
     public static final ResourceKey<Enchantment> CURSE_OF_MISFORTUNE_OF_THE_SEA =
             ResourceKey.create(Registries.ENCHANTMENT, fromNamespaceAndPath(ModInfo.ID, "curse_of_misfortune_of_the_sea"));
 
+    public static final ResourceKey<Enchantment> CURSE_OF_STILL_WATERS =
+            ResourceKey.create(Registries.ENCHANTMENT, fromNamespaceAndPath(ModInfo.ID, "curse_of_still_waters"));
+
 }

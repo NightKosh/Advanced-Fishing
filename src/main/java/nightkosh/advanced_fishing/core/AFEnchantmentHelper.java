@@ -12,6 +12,7 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.Level;
 import net.neoforged.neoforge.event.entity.player.ItemFishedEvent;
+import org.apache.commons.lang3.mutable.MutableFloat;
 
 import static nightkosh.advanced_fishing.ModAdvancedFishing.LOGGER;
 
@@ -66,6 +67,14 @@ public class AFEnchantmentHelper {
                 player.igniteForSeconds(5);
             }
         }
+    }
+
+    public static int getFishingTimeReductionTicks(ServerLevel level, ItemStack rod, Player player) {
+        // Vanilla clamps the combined effect to zero, which discards delays.
+        var seconds = new MutableFloat(0);
+        EnchantmentHelper.runIterationOnItem(rod, (enchantment, rank) ->
+                enchantment.value().modifyFishingTimeReduction(level, rank, rod, player, seconds));
+        return Math.round(seconds.floatValue() * 20);
     }
 
     public static int getLuckBonus(ServerLevel level, ItemStack fishingPole, Player player) {

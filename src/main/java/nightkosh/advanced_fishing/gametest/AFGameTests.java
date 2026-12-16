@@ -12,8 +12,10 @@ import net.neoforged.neoforge.event.RegisterGameTestsEvent;
 import net.neoforged.neoforge.registries.RegisterEvent;
 import nightkosh.advanced_fishing.api.ModInfo;
 
+import nightkosh.advanced_fishing.gametest.enchantments.StillWatersTests;
 import nightkosh.advanced_fishing.gametest.recipes.RecipeGameTests;
 
+import java.util.HashMap;
 import java.util.Map;
 import java.util.function.Consumer;
 
@@ -29,9 +31,10 @@ public final class AFGameTests {
     private static final Map<String, Consumer<GameTestHelper>> TESTS = testsMap();
 
     private static Map<String, Consumer<GameTestHelper>> testsMap() {
-        var tests = new java.util.HashMap<>(RecipeGameTests.TESTS);
+        var tests = new HashMap<>(RecipeGameTests.TESTS);
         tests.put("advancements", AdvancementTests::run);
         tests.put("resources", ResourceIntegrityTests::run);
+        tests.put("still_waters", StillWatersTests::run);
         return Map.copyOf(tests);
     }
 

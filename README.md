@@ -97,3 +97,7 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
     ```
         /enchant @s advanced_fishing:curse_of_misfortune_of_the_sea 3
     ``` 
+5. Curse of Still Waters
+    ```
+        /enchant @s advanced_fishing:curse_of_still_waters 3
+    ``` 
