@@ -50,6 +50,7 @@ public class CatchManager implements ICatchManager {
         CATCH_WATER.put(h -> h.is(BiomeTags.IS_OCEAN), CatchManager::getOceanCatch);
         CATCH_WATER.put(h -> h.is(BiomeTags.IS_BEACH), CatchManager::getBeachCatch);
         CATCH_WATER.put(h -> h.is(BiomeTags.IS_END), CatchManager::getEndCatch);
+        CATCH_WATER.put(h -> h.is(Biomes.DEEP_DARK), CatchManager::getDeepDarkCatch);
         CATCH_WATER.put(h -> {
             return h.is(Biomes.DESERT)
                     || h.is(Biomes.BADLANDS)
@@ -218,10 +219,8 @@ public class CatchManager implements ICatchManager {
     }
 
     public static boolean isInCave(Level level, BlockPos pos) {
-        while (!level.getBlockState(pos).isAir() && pos.getY() < 150) {
-            pos = pos.above();
-        }
-        return !level.canSeeSky(pos.above());
+        return level.getBiome(pos).is(BiomeTags.IS_CAVE) ||
+                (pos.getY() < 50 && !level.canSeeSkyFromBelowWater(pos));
     }
 
     public static List<ItemStack> getOceanCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
@@ -234,6 +233,10 @@ public class CatchManager implements ICatchManager {
 
     public static List<ItemStack> getBeachCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
         return getCatch(lootBuilder, level, AFTLootTables.FISHING_OCEAN);
+    }
+
+    public static List<ItemStack> getDeepDarkCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
+        return getCatch(lootBuilder, level, AFTLootTables.FISHING_DEEP_DARK);
     }
 
     public static List<ItemStack> getEndCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {
