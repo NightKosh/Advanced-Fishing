@@ -88,6 +88,7 @@ public class ItemFish extends Item {
                 break;
             case BRIMSTONE_CRAYFISH:
             case VERMILION_CRAB:
+            case SULFURSPINE:
                 entity.addEffect(new MobEffectInstance(MobEffects.POISON, 200, 1));
                 entity.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 200, 1));
                 break;
@@ -107,6 +108,7 @@ public class ItemFish extends Item {
             case CURSED_KOI:
             case BRIMSTONE_CRAYFISH:
             case VERMILION_CRAB:
+            case SULFURSPINE:
                 consumer.accept(Component.translatable("fish_effects.advanced_fishing.poison"));
                 break;
             case GEYSER_SALMON:

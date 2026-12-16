@@ -70,6 +70,7 @@ final class AdvancementTests {
         receive("emerald_salmon", "deep_caverns", "is_this_tradable", "root");
         receive("armored_cod", "deep_caverns", "root");
         receive("dripstone_pufferfish", "deep_caverns", "root");
+        receive("sulfurspine", "deep_caverns", "root");
         receive("geyser_salmon", "deep_caverns", "root");
         receive("ender_shad", "beyond_the_void", "root");
         receive("explosive_crucian", "root", "somethings_hissing", "the_local_catch");

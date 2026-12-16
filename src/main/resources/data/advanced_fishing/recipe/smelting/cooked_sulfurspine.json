@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "group" : "cooked_pufferfish",
+  "category": "food",
+  "ingredient": "advanced_fishing:sulfurspine",
+  "result": {
+    "id": "advanced_fishing:cooked_pufferfish"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

@@ -72,6 +72,7 @@ public enum EnumFishType {
     RAY_PHANTOM("ray_phantom", 1, Rarity.RARE),
 
     GEYSER_SALMON("geyser_salmon", 1, Rarity.UNCOMMON),
+    SULFURSPINE("sulfurspine", 1, Rarity.RARE),
 
     ARMORED_COD("armored_cod", 1),
     DRIPSTONE_PUFFERFISH("dripstone_pufferfish", 1, Rarity.UNCOMMON),
