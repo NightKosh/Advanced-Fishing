@@ -8,17 +8,15 @@
         {
           "type": "minecraft:item",
           "name": "advanced_fishing:blazing_fishing_pole",
-          "functions": [
-            {
-              "add": false,
-              "damage": {
-                "type": "minecraft:uniform",
-                "max": 0.25,
-                "min": 0
-              },
-              "function": "minecraft:set_damage"
+          "modifier": {
+            "type": "minecraft:set_damage",
+            "add": false,
+            "damage": {
+              "type": "minecraft:uniform",
+              "max": 0.25,
+              "min": 0
             }
-          ]
+          }
         }
       ]
     }

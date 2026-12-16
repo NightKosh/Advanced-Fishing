@@ -14,35 +14,33 @@
           "weight": 40,
           "type": "minecraft:item",
           "name": "advanced_fishing:blazing_fishing_pole",
-          "functions": [
-            {
-              "add": false,
-              "damage": {
-                "type": "minecraft:uniform",
-                "max": 0.25,
-                "min": 0
-              },
-              "function": "minecraft:set_damage"
+          "modifier": {
+            "type": "minecraft:set_damage",
+            "add": false,
+            "damage": {
+              "type": "minecraft:uniform",
+              "max": 0.25,
+              "min": 0
             }
-          ]
+          }
         },
         {
           "weight": 30,
           "type": "minecraft:item",
           "name": "advanced_fishing:blazing_fishing_pole",
-          "functions": [
+          "modifier": [
             {
+              "type": "minecraft:set_damage",
               "add": false,
               "damage": {
                 "type": "minecraft:uniform",
                 "max": 0.25,
                 "min": 0
-              },
-              "function": "minecraft:set_damage"
+              }
             },
             {
+              "type": "minecraft:enchant_with_levels",
               "levels": 30,
-              "function": "minecraft:enchant_with_levels",
               "options": "#minecraft:on_random_loot"
             }
           ]
