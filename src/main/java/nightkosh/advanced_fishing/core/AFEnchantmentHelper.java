@@ -4,6 +4,7 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.player.Player;
@@ -25,10 +26,14 @@ import static nightkosh.advanced_fishing.ModAdvancedFishing.LOGGER;
 public class AFEnchantmentHelper {
 
     public static void applyItemFishedEventEffect(ItemFishedEvent event, Level level, Player player) {
+        applyItemFishedEventEffect(event, level, player, level.getRandom());
+    }
+
+    public static void applyItemFishedEventEffect(ItemFishedEvent event, Level level, Player player, RandomSource random) {
         if (player != null && !level.isClientSide()) {
             var mainItem = player.getMainHandItem();
             var offhandItem = player.getOffhandItem();
-            if (level.getRandom().nextInt(10) < 3) {
+            if (random.nextInt(10) < 3) {
                 var ench = getEnchantmentHolder(level, AFEnchantments.CURSE_OF_FALSE_BITE);
                 if (isEnchanted(ench, mainItem) || isEnchanted(ench, offhandItem)) {
                     if (AFConfig.DEBUG_MODE.get()) {
@@ -39,7 +44,7 @@ public class AFEnchantmentHelper {
                 }
             }
             var ench = getEnchantmentHolder(level, AFEnchantments.CURSE_OF_THE_ABYSS);
-            if (level.getRandom().nextInt(10) < 2 &&
+            if (random.nextInt(10) < 2 &&
                     (isEnchanted(ench, mainItem) || isEnchanted(ench, offhandItem))) {
                 if (AFConfig.DEBUG_MODE.get()) {
                     LOGGER.info("Summon drowned near player {} due to CURSE_OF_THE_ABYSS", player.getScoreboardName());

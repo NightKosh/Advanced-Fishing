@@ -26,8 +26,7 @@ public final class StillWatersTests {
     public static void run(GameTestHelper helper) {
         var level = helper.getLevel();
         var registry = level.registryAccess().lookupOrThrow(Registries.ENCHANTMENT);
-        var curse = registry.getOrThrow(AFEnchantments.CURSE_OF_STILL_WATERS);
-        helper.assertTrue(curse.value().getMaxLevel() == 3, "Expected three levels of Still Waters");
+        var curse = CurseTestHelper.checkCurse(helper, AFEnchantments.CURSE_OF_STILL_WATERS, 3);
         helper.assertTrue(!Enchantment.areCompatible(curse, registry.getOrThrow(Enchantments.LURE)),
                 "Still Waters must conflict with Lure");
         var player = helper.makeMockPlayer(GameType.SURVIVAL);

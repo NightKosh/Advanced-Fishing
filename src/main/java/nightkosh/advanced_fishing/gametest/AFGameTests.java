@@ -12,7 +12,10 @@ import net.neoforged.neoforge.event.RegisterGameTestsEvent;
 import net.neoforged.neoforge.registries.RegisterEvent;
 import nightkosh.advanced_fishing.api.ModInfo;
 
+import nightkosh.advanced_fishing.gametest.enchantments.AbyssTests;
+import nightkosh.advanced_fishing.gametest.enchantments.FalseBiteTests;
 import nightkosh.advanced_fishing.gametest.enchantments.MisfortuneTests;
+import nightkosh.advanced_fishing.gametest.enchantments.ScorchingLineTests;
 import nightkosh.advanced_fishing.gametest.enchantments.StillWatersTests;
 import nightkosh.advanced_fishing.gametest.recipes.RecipeGameTests;
 
@@ -39,6 +42,10 @@ public final class AFGameTests {
         tests.put("crab_pot_on_hopper", CrabPotTests::placeOnHopper);
         tests.put("still_waters", StillWatersTests::run);
         tests.put("misfortune", MisfortuneTests::run);
+        tests.put("false_bite", FalseBiteTests::run);
+        tests.put("curse_of_the_abyss", AbyssTests::run);
+        tests.put("scorching_line", ScorchingLineTests::run);
+        tests.put("combined_fishing_curses", FalseBiteTests::combined);
         return Map.copyOf(tests);
     }
 

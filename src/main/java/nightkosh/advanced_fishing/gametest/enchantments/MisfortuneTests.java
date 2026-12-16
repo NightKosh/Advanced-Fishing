@@ -21,9 +21,8 @@ public final class MisfortuneTests {
     public static void run(GameTestHelper helper) {
         var level = helper.getLevel();
         var registry = level.registryAccess().lookupOrThrow(Registries.ENCHANTMENT);
-        var curse = registry.getOrThrow(AFEnchantments.CURSE_OF_MISFORTUNE_OF_THE_SEA);
+        var curse = CurseTestHelper.checkCurse(helper, AFEnchantments.CURSE_OF_MISFORTUNE_OF_THE_SEA, 3);
         var luck = registry.getOrThrow(Enchantments.LUCK_OF_THE_SEA);
-        helper.assertTrue(curse.value().getMaxLevel() == 3, "Expected three levels of Misfortune");
         helper.assertTrue(!Enchantment.areCompatible(curse, luck), "Misfortune must conflict with Luck of the Sea");
 
         var player = helper.makeMockPlayer(GameType.SURVIVAL);
