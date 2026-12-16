@@ -42,7 +42,7 @@ final class CraftingTests {
                 "advanced_fishing:bone_fish");
         craft(helper, "fish_to_brown_mushroom", "minecraft:brown_mushroom", 5, 1,
                 "advanced_fishing:brown_shroomfin");
-        craft(helper, "fish_to_chorus_fruit", "minecraft:chorus_fruit", 1, 1,
+        craft(helper, "fish_to_chorus_fruit", "minecraft:popped_chorus_fruit", 4, 1,
                 "advanced_fishing:chorus_koi");
         craft(helper, "fish_to_clay", "minecraft:clay_ball", 4, 1,
                 "advanced_fishing:mud_tuna");
