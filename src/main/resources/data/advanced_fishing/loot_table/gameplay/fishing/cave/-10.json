@@ -19,11 +19,6 @@
           "type": "minecraft:item",
           "name": "advanced_fishing:charged_bullhead",
           "weight": 33
-        },
-        {
-          "type": "minecraft:item",
-          "name": "advanced_fishing:cave_trout",
-          "weight": 14
         }
       ]
     }

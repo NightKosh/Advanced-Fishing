@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced_fishing:dripstone_pufferfish"
+  ],
+  "result": {
+    "id": "minecraft:pointed_dripstone",
+    "count": 4
+  }
+}

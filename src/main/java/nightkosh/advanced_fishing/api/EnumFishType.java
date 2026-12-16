@@ -47,7 +47,6 @@ public enum EnumFishType {
     AMETHYST_CATFISH("amethyst_catfish", 1, Rarity.RARE),
     EMERALD_SALMON("emerald_salmon", 1, Rarity.RARE),
     DIAMOND_KOI("diamond_koi", 1, Rarity.EPIC),
-    CAVE_TROUT("cave_trout", 2, Rarity.RARE),
 
     NETHER_STURGEON("nether_sturgeon", 1),
     MAGMA_JELLYFISH("magma_jellyfish", 1),
@@ -73,6 +72,10 @@ public enum EnumFishType {
     RAY_PHANTOM("ray_phantom", 1, Rarity.RARE),
 
     GEYSER_SALMON("geyser_salmon", 1, Rarity.UNCOMMON),
+
+    ARMORED_COD("armored_cod", 1),
+    DRIPSTONE_PUFFERFISH("dripstone_pufferfish", 1, Rarity.UNCOMMON),
+    CAVE_TROUT("cave_trout", 2, Rarity.RARE),
 
     MAGIKARP("magikarp", 1, 0.05F, Rarity.EPIC),
 

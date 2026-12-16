@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "has_my_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:dripstone_pufferfish"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "advanced_fishing:fish_to_pointed_dripstone",
+      "advanced_fishing:campfire/cooked_dripstone_pufferfish",
+      "advanced_fishing:smelting/cooked_dripstone_pufferfish",
+      "advanced_fishing:smoking/cooked_dripstone_pufferfish"
+    ]
+  }
+}

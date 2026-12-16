@@ -68,6 +68,8 @@ final class AdvancementTests {
         receive("cursed_koi", "a_terrible_catch", "bad_omen", "root");
         receive("diamond_koi", "deep_caverns", "root", "treasure_of_the_caves");
         receive("emerald_salmon", "deep_caverns", "is_this_tradable", "root");
+        receive("armored_cod", "deep_caverns", "root");
+        receive("dripstone_pufferfish", "deep_caverns", "root");
         receive("geyser_salmon", "deep_caverns", "root");
         receive("ender_shad", "beyond_the_void", "root");
         receive("explosive_crucian", "root", "somethings_hissing", "the_local_catch");

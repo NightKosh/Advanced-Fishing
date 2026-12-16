@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced_fishing:armored_cod"
+  ],
+  "result": {
+    "id": "minecraft:flint",
+    "count": 2
+  }
+}

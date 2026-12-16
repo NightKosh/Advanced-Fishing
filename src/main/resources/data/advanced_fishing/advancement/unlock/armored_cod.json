@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "has_my_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:armored_cod"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "advanced_fishing:fish_to_flint",
+      "advanced_fishing:campfire/cooked_armored_cod",
+      "advanced_fishing:smelting/cooked_armored_cod",
+      "advanced_fishing:smoking/cooked_armored_cod"
+    ]
+  }
+}

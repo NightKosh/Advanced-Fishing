@@ -54,6 +54,10 @@ final class CraftingTests {
                 "advanced_fishing:diamond_koi", "advanced_fishing:diamond_koi");
         craft(helper, "fish_to_emerald", "minecraft:emerald", 1, 1,
                 "advanced_fishing:emerald_salmon");
+        craft(helper, "fish_to_flint", "minecraft:flint", 2, 1,
+                "advanced_fishing:armored_cod");
+        craft(helper, "fish_to_pointed_dripstone", "minecraft:pointed_dripstone", 4, 1,
+                "advanced_fishing:dripstone_pufferfish");
         craft(helper, "fish_to_magma_block", "minecraft:magma_block", 1, 2,
                 "advanced_fishing:geyser_salmon", "advanced_fishing:geyser_salmon");
         craft(helper, "fish_to_end_stone", "minecraft:end_stone", 1, 1,

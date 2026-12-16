@@ -54,7 +54,6 @@
               "advanced_fishing:amethyst_catfish",
               "advanced_fishing:emerald_salmon",
               "advanced_fishing:diamond_koi",
-              "advanced_fishing:cave_trout",
 
               "advanced_fishing:squid_glow",
               "advanced_fishing:specular_snapper",
@@ -62,6 +61,10 @@
               "advanced_fishing:ray_phantom",
 
               "advanced_fishing:geyser_salmon",
+
+              "advanced_fishing:armored_cod",
+              "advanced_fishing:dripstone_pufferfish",
+              "advanced_fishing:cave_trout",
 
               "advanced_fishing:nether_sturgeon",
               "advanced_fishing:magma_jellyfish",
