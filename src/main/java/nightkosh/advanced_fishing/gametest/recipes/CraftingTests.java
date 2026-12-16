@@ -96,7 +96,7 @@ final class CraftingTests {
                 "advanced_fishing:iron_bass");
         craft(helper, "fish_to_lava", "minecraft:lava_bucket", 1, 2,
                 "advanced_fishing:magma_jellyfish", "minecraft:bucket");
-        craft(helper, "fish_to_lazurit", "minecraft:lapis_lazuli", 5, 1,
+        craft(helper, "fish_to_lazurit", "minecraft:lapis_lazuli", 3, 1,
                 "advanced_fishing:crystal_mullet");
         craft(helper, "fish_to_lily_pad", "minecraft:lily_pad", 1, 1,
                 "advanced_fishing:ray_swamp");
@@ -118,7 +118,7 @@ final class CraftingTests {
                 "advanced_fishing:quartz_chub");
         craft(helper, "fish_to_red_mushroom", "minecraft:red_mushroom", 5, 1,
                 "advanced_fishing:red_shroomfin");
-        craft(helper, "fish_to_redstone", "minecraft:redstone", 5, 1,
+        craft(helper, "fish_to_redstone", "minecraft:redstone", 3, 1,
                 "advanced_fishing:charged_bullhead");
         craft(helper, "fish_to_sand", "minecraft:sand", 1, 1,
                 "advanced_fishing:sandy_bass");
