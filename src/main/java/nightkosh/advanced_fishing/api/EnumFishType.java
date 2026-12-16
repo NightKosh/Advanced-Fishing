@@ -68,8 +68,9 @@ public enum EnumFishType {
     CURSED_KOI("cursed_koi", 1, Rarity.RARE),
 
     GLOW_SQUID("squid_glow", 1),
-    SPECULAR_SNAPPER("specular_snapper", 2, Rarity.RARE),
-    RAY_PHANTOM("ray_phantom", 1),
+    SPECULAR_SNAPPER("specular_snapper", 2, Rarity.UNCOMMON),
+    SCULK_ANGLER_FISH("angler_fish_sculk", 1, Rarity.RARE),
+    RAY_PHANTOM("ray_phantom", 1, Rarity.RARE),
 
     MAGIKARP("magikarp", 1, 0.05F, Rarity.EPIC),
 

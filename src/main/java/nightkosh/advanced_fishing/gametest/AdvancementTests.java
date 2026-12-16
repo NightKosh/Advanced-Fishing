@@ -96,6 +96,7 @@ final class AdvancementTests {
         receive("spookyfin", "a_terrible_catch", "root");
         receive("squid", "open_waters", "root");
         receive("squid_glow", "deep_caverns", "root");
+        receive("angler_fish_sculk", "deep_caverns", "root");
         receive("ray_phantom", "deep_caverns", "root");
         receive("sunfish", "desert_catch", "root", "sunken_treasure");
         receive("ray_swamp", "murky_waters", "root", "swamp_fisher");

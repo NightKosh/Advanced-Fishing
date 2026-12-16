@@ -163,6 +163,7 @@ public class ItemFish extends Item {
 
                 fishType == EnumFishType.GLOW_SQUID ||
                 fishType == EnumFishType.SPECULAR_SNAPPER ||
+                fishType == EnumFishType.SCULK_ANGLER_FISH ||
                 fishType == EnumFishType.RAY_PHANTOM ||
 
                 fishType == EnumFishType.MAGIKARP;

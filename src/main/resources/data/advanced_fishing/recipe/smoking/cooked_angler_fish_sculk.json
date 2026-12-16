@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "group" : "cooked_angler_fish",
+  "category": "food",
+  "ingredient": "advanced_fishing:angler_fish_sculk",
+  "result": {
+    "id": "advanced_fishing:cooked_angler_fish",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

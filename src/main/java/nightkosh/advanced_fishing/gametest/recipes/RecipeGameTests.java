@@ -50,6 +50,7 @@ public final class RecipeGameTests {
                 new Dish("advanced_fishing:amethyst_catfish", "advanced_fishing:cooked_catfish", 1),
                 new Dish("advanced_fishing:angelfish", "minecraft:cooked_cod", 2),
                 new Dish("advanced_fishing:angler_fish", "advanced_fishing:cooked_angler_fish", 1),
+                new Dish("advanced_fishing:angler_fish_sculk", "advanced_fishing:cooked_angler_fish", 1),
                 new Dish("advanced_fishing:blaze_pike", "advanced_fishing:cooked_pike", 1),
                 new Dish("advanced_fishing:blue_crayfish", "advanced_fishing:cooked_crayfish", 2),
                 new Dish("advanced_fishing:blue_jellyfish", "advanced_fishing:cooked_jellyfish", 1),

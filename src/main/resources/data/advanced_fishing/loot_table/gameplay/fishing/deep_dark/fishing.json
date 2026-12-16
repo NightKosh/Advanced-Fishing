@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "name": "fishing_deep_dark",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "advanced_fishing:gameplay/fishing/deep_dark/tier_1",
+          "weight": 100,
+          "quality": -12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "advanced_fishing:gameplay/fishing/deep_dark/tier_2",
+          "weight": 60,
+          "quality": 0
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "advanced_fishing:gameplay/fishing/deep_dark/tier_3",
+          "weight": 26,
+          "quality": 7
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "advanced_fishing:gameplay/fishing/deep_dark/tier_4",
+          "weight": 14,
+          "quality": 5
+        }
+      ]
+    }
+  ]
+}
