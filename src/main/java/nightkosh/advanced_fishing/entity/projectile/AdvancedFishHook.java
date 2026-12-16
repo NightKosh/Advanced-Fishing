@@ -253,16 +253,16 @@ public class AdvancedFishHook extends AFishHook {
                         new BlockPos((int) this.getX(), Mth.floor(this.getY()), (int) this.getZ()))
                 .getBlock();
 
+        float totalLuck = this.luck + this.getPlayerOwner().getLuck();
         var lootBuilder = new LootParams.Builder((ServerLevel) this.level())
                 .withParameter(LootContextParams.THIS_ENTITY, this)
                 .withParameter(LootContextParams.ATTACKING_ENTITY, this.getOwner())
                 .withParameter(LootContextParams.ORIGIN, this.position())
                 .withParameter(LootContextParams.TOOL, itemStack)
-                .withLuck(this.luck + this.getPlayerOwner().getLuck());
+                .withLuck(totalLuck);
 
         var tempList = CatchManager.INSTANCE.getICatch(this.level(), this.blockPosition(), liquidBlock)
-                .getCatch(lootBuilder, this.level(), this.blockPosition(),
-                        (this.luck + this.getPlayerOwner().getLuck()) * 1.5F);
+                .getCatch(lootBuilder, this.level(), this.blockPosition(), totalLuck);
         if (tempList.isEmpty()) {
             if (AFConfig.DEBUG_MODE.get()) {
                 LOGGER.info("No catch!!!!!");

@@ -8,25 +8,25 @@
         {
           "type": "minecraft:loot_table",
           "value": "advanced_fishing:gameplay/fishing/lava/tier_1",
-          "weight": 52,
-          "quality": 4
+          "weight": 100,
+          "quality": -12
         },
         {
           "type": "minecraft:loot_table",
           "value": "advanced_fishing:gameplay/fishing/lava/tier_2",
-          "weight": 32,
-          "quality": 7
+          "weight": 60,
+          "quality": 0
         },
         {
           "type": "minecraft:loot_table",
           "value": "advanced_fishing:gameplay/fishing/lava/tier_3",
-          "weight": 13,
+          "weight": 26,
           "quality": 7
         },
         {
           "type": "minecraft:loot_table",
           "value": "advanced_fishing:gameplay/fishing/lava/treasure",
-          "weight": 3,
+          "weight": 14,
           "quality": 5
         }
       ]

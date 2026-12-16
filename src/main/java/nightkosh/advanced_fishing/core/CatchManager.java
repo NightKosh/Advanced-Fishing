@@ -13,7 +13,6 @@ import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.storage.loot.BuiltInLootTables;
 import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import nightkosh.advanced_fishing.api.fishing_catch.ICatch;
@@ -35,6 +34,9 @@ import static nightkosh.advanced_fishing.ModAdvancedFishing.LOGGER;
 public class CatchManager implements ICatchManager {
 
     public static final CatchManager INSTANCE = new CatchManager();
+    private static final int BASE_TREASURE_CHANCE = 3;
+    private static final int BASE_WATER_JUNK_CHANCE = 20;
+    private static final int WATER_JUNK_REDUCTION_PER_LUCK = 5;
 
     private static final Map<Block, ICatch> CATCH = new HashMap<>();
     private static final Map<IWaterCondition, ILiquidCatch> CATCH_WATER = new HashMap<>();
@@ -142,18 +144,21 @@ public class CatchManager implements ICatchManager {
     }
 
     public static List<ItemStack> getWaterCatch(LootParams.Builder lootBuilder, Level level, BlockPos pos, float luck, boolean withJunk) {
-        int chance = getChance(level.getRandom(), luck);
+        int roll = level.getRandom().nextInt(100);
+        int luckLevel = Math.round(luck);
+        int junkChance = BASE_WATER_JUNK_CHANCE - luckLevel * WATER_JUNK_REDUCTION_PER_LUCK;
+        int treasureChance = BASE_TREASURE_CHANCE + luckLevel;
 
         if (AFConfig.DEBUG_MODE.get()) {
             LOGGER.info("Get fishing catch from water");
         }
 
-        if (withJunk && chance < 10) {
+        if (withJunk && roll < junkChance) {
             if (AFConfig.DEBUG_MODE.get()) {
                 LOGGER.info("Going to catch junk");
             }
             return getCatch(lootBuilder, level, AFTLootTables.FISHING_JUNK);
-        } else if (chance < 95) {
+        } else if (roll < 100 - treasureChance) {
             List<ItemStack> list = new ArrayList<>();
             if (isInCave(level, pos) && getChance(level.getRandom(), luck) >= 30) {
                 if (AFConfig.DEBUG_MODE.get()) {
@@ -266,7 +271,7 @@ public class CatchManager implements ICatchManager {
 
         if (biomeHolder.is(BiomeTags.IS_NETHER)) {
             int chance = getChance(level.getRandom(), luck);
-            if (chance < 95) {
+            if (chance < 100 - BASE_TREASURE_CHANCE) {
                 List<ItemStack> list = new ArrayList<>();
                 if (AFConfig.DEBUG_MODE.get()) {
                     LOGGER.info("Fishing in " + getBiomeRes(biomeHolder));
@@ -314,8 +319,6 @@ public class CatchManager implements ICatchManager {
                 .reloadableRegistries()
                 .getLootTable(ResourceKey.create(Registries.LOOT_TABLE, lootTableRes))
                 .getRandomItems(lootBuilder.create(LootContextParamSets.FISHING));
-        level.getServer()
-                .reloadableRegistries().getLootTable(BuiltInLootTables.FISHING);
 
         if (AFConfig.DEBUG_MODE.get() && !fishingCatch.isEmpty()) {
             LOGGER.info("You catch next items : ");

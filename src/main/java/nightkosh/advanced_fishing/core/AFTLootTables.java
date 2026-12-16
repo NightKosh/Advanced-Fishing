@@ -14,7 +14,7 @@ import static net.minecraft.resources.Identifier.withDefaultNamespace;
  */
 public class AFTLootTables {
 
-    public static final Identifier FISHING_VANILLA = withDefaultNamespace("gameplay/fishing");
+    public static final Identifier FISHING_VANILLA = withDefaultNamespace("gameplay/fishing/fish");
 
     public static final Identifier FISHING_JUNK = withDefaultNamespace("gameplay/fishing/junk");
 

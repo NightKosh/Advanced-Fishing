@@ -38,7 +38,7 @@ import javax.annotation.Nonnull;
 public class FishingDynamite extends ThrowableItemProjectile {
 
     private static final int ADDITIONAL_FISH_COUNT = 5;
-    private static final float LUCK = -1;
+    private static final float LUCK = -5;
     private static final ExplosionDamageCalculator DAMAGE_CALCULATOR = new ExplosionDamageCalculator() {
         @Override
         public float getEntityDamageAmount(Explosion explosion, Entity entity, float exposure) {
