@@ -1,6 +1,6 @@
 # Advanced Fishing [![CurseForge](https://cf.way2muchnoise.eu/full_303541_downloads.svg)](https://www.curseforge.com/minecraft/mc-mods/advanced-fishing) [![CurseForge](https://cf.way2muchnoise.eu/versions/For%20MC_303541_all.svg)](https://www.curseforge.com/minecraft/mc-mods/advanced-fishing)
 
-This mod adds new 43 fishes, blaze fishing rod, luck potion recipe, experience bottle recipe and overrides fishing mechanics. All new and vanilla fishes can be caught only in own types of biomes, dimensions and liquids.
+This mod adds new 75 fishes, blaze fishing rod, fishing tnt, crab pot, luck potion recipe, experience bottle recipe, new fishing enchantments and overrides fishing mechanics. All new and vanilla fishes can be caught only in own types of biomes, dimensions and liquids.
 
 ![advanced_fishing](https://github.com/user-attachments/assets/daff63c8-1043-4679-8103-b3d3341e8539)
 
