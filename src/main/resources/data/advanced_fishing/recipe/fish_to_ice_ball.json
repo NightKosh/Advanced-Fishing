@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced_fishing:frostfang"
+  ],
+  "result": {
+    "id": "minecraft:ice_ball",
+    "count": 1
+  }
+}

@@ -74,6 +74,10 @@ public enum EnumFishType {
     MOSSY_EEL("mossy_eel", 2, Rarity.UNCOMMON),
     RAY_BLOOMTAIL("ray_bloomtail", 1, Rarity.RARE),
 
+    FROSTSPINE("frostspine", 1),
+    GLACIAL_CATFISH("glacial_catfish", 1, Rarity.UNCOMMON),
+    FROSTFANG("frostfang", 1, Rarity.RARE),
+
     GEYSER_SALMON("geyser_salmon", 1, Rarity.UNCOMMON),
     SULFURSPINE("sulfurspine", 1, Rarity.RARE),
 

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced_fishing:glacial_catfish"
+  ],
+  "result": {
+    "id": "minecraft:ice_crystal",
+    "count": 1
+  }
+}

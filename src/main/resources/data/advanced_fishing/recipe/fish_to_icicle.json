@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "advanced_fishing:frostspine"
+  ],
+  "result": {
+    "id": "minecraft:icicle",
+    "count": 4
+  }
+}

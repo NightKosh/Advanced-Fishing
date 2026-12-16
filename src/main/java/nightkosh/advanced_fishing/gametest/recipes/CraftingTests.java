@@ -60,6 +60,12 @@ final class CraftingTests {
                 "advanced_fishing:dripstone_pufferfish");
         craft(helper, "fish_to_sulfur_spike", "minecraft:sulfur_spike", 4, 1,
                 "advanced_fishing:sulfurspine");
+        craft(helper, "fish_to_icicle", "minecraft:icicle", 4, 1,
+                "advanced_fishing:frostspine");
+        craft(helper, "fish_to_ice_crystal", "minecraft:ice_crystal", 1, 1,
+                "advanced_fishing:glacial_catfish");
+        craft(helper, "fish_to_ice_ball", "minecraft:ice_ball", 1, 1,
+                "advanced_fishing:frostfang");
         craft(helper, "fish_to_moss_block", "minecraft:moss_block", 1, 1,
                 "advanced_fishing:mossy_eel");
         craft(helper, "fish_to_spore_blossom", "minecraft:spore_blossom", 1, 1,
