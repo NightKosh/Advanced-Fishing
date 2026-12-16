@@ -59,7 +59,7 @@ final class AdvancementTests {
         receive("bone_fish", "a_terrible_catch", "root");
         receive("brown_shroomfin", "fungal_shores", "root");
         receive("catfish", "root", "the_local_catch");
-        receive("cave_trout", "deep_caverns", "root");
+        receive("cave_trout", "deep_caverns", "root", "underwater_spelunking");
         receive("charged_bullhead", "deep_caverns", "root");
         receive("chorus_koi", "beyond_the_void", "root", "warped_catch");
         receive("coal_crucian", "deep_caverns", "root");
@@ -70,12 +70,12 @@ final class AdvancementTests {
         receive("emerald_salmon", "deep_caverns", "is_this_tradable", "root");
         receive("armored_cod", "deep_caverns", "root");
         receive("dripstone_pufferfish", "deep_caverns", "root");
-        receive("sulfurspine", "deep_caverns", "root");
+        receive("sulfurspine", "deep_caverns", "root", "something_fishy");
         receive("frostspine", "deep_caverns", "root");
         receive("glacial_catfish", "deep_caverns", "root");
-        receive("frostfang", "deep_caverns", "root");
+        receive("frostfang", "deep_caverns", "root", "deep_freeze");
         receive("mossy_eel", "deep_caverns", "root");
-        receive("ray_bloomtail", "deep_caverns", "root");
+        receive("ray_bloomtail", "deep_caverns", "root", "fish_bouquet");
         receive("geyser_salmon", "deep_caverns", "root");
         receive("ender_shad", "beyond_the_void", "root");
         receive("explosive_crucian", "root", "somethings_hissing", "the_local_catch");
@@ -106,7 +106,7 @@ final class AdvancementTests {
         receive("squid", "open_waters", "root");
         receive("squid_glow", "deep_caverns", "root");
         receive("angler_fish_sculk", "deep_caverns", "root");
-        receive("ray_phantom", "deep_caverns", "root");
+        receive("ray_phantom", "deep_caverns", "root", "quiet_time");
         receive("sunfish", "desert_catch", "root", "sunken_treasure");
         receive("ray_swamp", "murky_waters", "root", "swamp_fisher");
         receive("withered_crucian", "root");

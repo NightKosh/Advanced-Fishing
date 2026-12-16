@@ -1,0 +1,26 @@
+{
+  "parent": "advanced_fishing:deep_caverns",
+  "display": {
+    "icon": { "id": "advanced_fishing:sulfurspine" },
+    "title": { "translate": "advancement.advanced_fishing.something_fishy" },
+    "description": { "translate": "advancement.advanced_fishing.something_fishy.desc" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:sulfurspine"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

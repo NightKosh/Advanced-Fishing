@@ -50,6 +50,11 @@ public class AFAdvancements {
     public static final Identifier LIQUID_LUCK = fromNamespaceAndPath(ModInfo.ID, "liquid_luck");
 
     public static final Identifier DEEP_CAVERNS = fromNamespaceAndPath(ModInfo.ID, "deep_caverns");
+    public static final Identifier DEEP_FREEZE = fromNamespaceAndPath(ModInfo.ID, "deep_freeze");
+    public static final Identifier FISH_BOUQUET = fromNamespaceAndPath(ModInfo.ID, "fish_bouquet");
+    public static final Identifier QUIET_TIME = fromNamespaceAndPath(ModInfo.ID, "quiet_time");
+    public static final Identifier SOMETHING_FISHY = fromNamespaceAndPath(ModInfo.ID, "something_fishy");
+    public static final Identifier UNDERWATER_SPELUNKING = fromNamespaceAndPath(ModInfo.ID, "underwater_spelunking");
     public static final Identifier ENCHANTED_CATCH = fromNamespaceAndPath(ModInfo.ID, "enchanted_catch");
     public static final Identifier IS_THIS_TRADABLE = fromNamespaceAndPath(ModInfo.ID, "is_this_tradable");
     public static final Identifier A_STRANGE_CRYSTAL = fromNamespaceAndPath(ModInfo.ID, "a_strange_crystal");

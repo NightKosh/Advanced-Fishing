@@ -1,0 +1,26 @@
+{
+  "parent": "advanced_fishing:deep_caverns",
+  "display": {
+    "icon": { "id": "advanced_fishing:frostfang" },
+    "title": { "translate": "advancement.advanced_fishing.deep_freeze" },
+    "description": { "translate": "advancement.advanced_fishing.deep_freeze.desc" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "advanced_fishing:frostfang"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
