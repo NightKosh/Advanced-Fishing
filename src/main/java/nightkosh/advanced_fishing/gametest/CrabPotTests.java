@@ -14,6 +14,10 @@ import net.minecraft.world.level.block.HopperBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.levelgen.LegacyRandomSource;
+import net.minecraft.world.level.storage.loot.LootParams;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
+import net.minecraft.world.phys.Vec3;
 import nightkosh.advanced_fishing.block_entity.CrabPotBlockEntity;
 import nightkosh.advanced_fishing.core.AFBlocks;
 import nightkosh.advanced_fishing.core.AFTLootTables;
@@ -33,6 +37,32 @@ final class CrabPotTests {
 
     private static final BlockPos POS = new BlockPos(1, 1, 1);
     private static final List<Item> JUNK = List.of(Items.BONE, Items.LEATHER, Items.STRING, Items.STICK, Items.INK_SAC);
+
+    static void drops(GameTestHelper helper) {
+        var level = helper.getLevel();
+        var pot = AFBlocks.CRAB_POT.get();
+        var table = level.getServer().reloadableRegistries().getLootTable(pot.getLootTable().orElseThrow());
+        var params = new LootParams.Builder(level)
+                .withParameter(LootContextParams.BLOCK_STATE, pot.defaultBlockState())
+                .withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(helper.absolutePos(POS)))
+                .withParameter(LootContextParams.TOOL, ItemStack.EMPTY);
+        var normal = table.getRandomItems(params.create(LootContextParamSets.BLOCK), 1L);
+        helper.assertTrue(normal.size() == 1 && normal.getFirst().is(pot.asItem()) && normal.getFirst().getCount() == 1,
+                "Breaking a crab pot should drop exactly one pot");
+
+        var explosion = params.withParameter(LootContextParams.EXPLOSION_RADIUS, 4.0F).create(LootContextParamSets.BLOCK);
+        for (float roll : new float[]{0.24F, 0.26F}) {
+            var drops = table.getRandomItems(explosion, new LegacyRandomSource(0) {
+                @Override
+                public float nextFloat() {
+                    return roll;
+                }
+            });
+            helper.assertTrue(roll < 0.25F ? drops.size() == 1 && drops.getFirst().is(pot.asItem()) : drops.isEmpty(),
+                    "Unexpected crab pot drops for explosion roll " + roll + ": " + drops);
+        }
+        helper.succeed();
+    }
 
     static void placeOnHopper(GameTestHelper helper) {
         var hopper = BlockPos.ZERO;

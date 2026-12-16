@@ -65,6 +65,7 @@ public final class AFGameTests {
         tests.put("fishing_dynamite_entity", FishingDynamiteTests::entity);
         tests.put("fishing_dynamite_advancement", FishingDynamiteTests::advancement);
         tests.put("crab_pot_on_hopper", CrabPotTests::placeOnHopper);
+        tests.put("crab_pot_drops", CrabPotTests::drops);
         tests.put("crab_pot_water", CrabPotTests::water);
         tests.put("crab_pot_bait", CrabPotTests::bait);
         tests.put("crab_pot_catch", CrabPotTests::catchAndJunk);
