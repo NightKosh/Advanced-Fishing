@@ -113,6 +113,14 @@ public class AFItems {
                             .saturationModifier(0.5F)//12
                             .build())));
 
+    public static final DeferredHolder<Item, Item> COOKED_SQUID =
+            ITEMS_REGISTER.register("cooked_squid", () -> new Item(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_squid")))
+                    .food(new FoodProperties.Builder()
+                            .nutrition(4)
+                            .saturationModifier(0.5F)//4
+                            .build())));
+
     public static final DeferredHolder<Item, Item> COOKED_JELLYFISH =
             ITEMS_REGISTER.register("cooked_jellyfish", () -> new Item(new Item.Properties()
                     .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_jellyfish")))

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "group" : "cooked_squid",
+  "category": "food",
+  "ingredient": "advanced_fishing:squid_glow",
+  "result": {
+    "id": "advanced_fishing:cooked_squid"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

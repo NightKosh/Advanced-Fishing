@@ -42,6 +42,7 @@ public class AFTabs {
                         output.accept(AFItems.COOKED_KOI.get());
                         output.accept(AFItems.COOKED_PLAICE.get());
                         output.accept(AFItems.COOKED_ANGLER_FISH.get());
+                        output.accept(AFItems.COOKED_SQUID.get());
                         output.accept(AFItems.COOKED_JELLYFISH.get());
                         output.accept(AFItems.COOKED_CRAYFISH.get());
                         output.accept(AFItems.COOKED_SHRIMP.get());

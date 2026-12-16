@@ -68,6 +68,8 @@ public enum EnumFishType {
     SPOOKYFIN("spookyfin", 1, Rarity.UNCOMMON),
     CURSED_KOI("cursed_koi", 1, Rarity.RARE),
 
+    GLOW_SQUID("squid_glow", 1),
+
     MAGIKARP("magikarp", 1, 0.05F, Rarity.EPIC),
 
     CRAYFISH("crayfish", 1, 0.05F),
