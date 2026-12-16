@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    "advanced_fishing:swamp_plaice"
+    "advanced_fishing:ray_swamp"
   ],
   "result": {
     "id": "minecraft:lily_pad"

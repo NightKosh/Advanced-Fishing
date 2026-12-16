@@ -77,7 +77,7 @@ final class CraftingTests {
         craft(helper, "fish_to_lazurit", "minecraft:lapis_lazuli", 5, 1,
                 "advanced_fishing:crystal_mullet");
         craft(helper, "fish_to_lily_pad", "minecraft:lily_pad", 1, 1,
-                "advanced_fishing:swamp_plaice");
+                "advanced_fishing:ray_swamp");
         craft(helper, "fish_to_magma_cream", "minecraft:magma_cream", 1, 1,
                 "advanced_fishing:magma_jellyfish");
         craft(helper, "fish_to_nether_wart", "minecraft:nether_wart", 2, 1,

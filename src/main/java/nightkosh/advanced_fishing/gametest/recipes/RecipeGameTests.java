@@ -105,7 +105,7 @@ public final class RecipeGameTests {
                 new Dish("advanced_fishing:squid", "advanced_fishing:cooked_squid", 1),
                 new Dish("advanced_fishing:squid_glow", "advanced_fishing:cooked_squid", 1),
                 new Dish("advanced_fishing:sunfish", "minecraft:cooked_cod", 2),
-                new Dish("advanced_fishing:swamp_plaice", "advanced_fishing:cooked_plaice", 1),
+                new Dish("advanced_fishing:ray_swamp", "advanced_fishing:cooked_ray", 1),
                 new Dish("minecraft:tropical_fish", "minecraft:cooked_cod", 1),
                 new Dish("advanced_fishing:vermilion_crab", "advanced_fishing:cooked_crab", 1),
                 new Dish("advanced_fishing:withered_crucian", "advanced_fishing:cooked_crucian", 1),

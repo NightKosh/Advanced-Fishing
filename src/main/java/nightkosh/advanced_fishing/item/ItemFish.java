@@ -58,7 +58,7 @@ public class ItemFish extends Item {
             case RED_SHROOMFIN:
             case BROWN_SHROOMFIN:
             case FUNGI_CATFISH:
-            case SWAMP_PLAICE:
+            case SWAMP_RAY:
             case CRYSTAL_MULLET:
             case CHARGED_BULLHEAD:
             case ABYSSAL_LURKER:

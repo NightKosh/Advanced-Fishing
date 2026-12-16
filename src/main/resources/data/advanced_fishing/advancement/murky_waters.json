@@ -1,7 +1,7 @@
 {
   "parent": "advanced_fishing:swamp_fisher",
   "display": {
-    "icon": { "id": "advanced_fishing:swamp_plaice" },
+    "icon": { "id": "advanced_fishing:ray_swamp" },
     "title": { "translate": "advancement.advanced_fishing.murky_waters" },
     "description": { "translate": "advancement.advanced_fishing.murky_waters.desc" },
     "frame": "goal",
@@ -16,7 +16,7 @@
         "items": [
           {
             "items": [
-              "advanced_fishing:swamp_plaice"
+              "advanced_fishing:ray_swamp"
             ]
           }
         ]

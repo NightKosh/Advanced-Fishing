@@ -97,7 +97,7 @@ final class AdvancementTests {
         receive("squid", "open_waters", "root");
         receive("squid_glow", "deep_caverns", "root");
         receive("sunfish", "desert_catch", "root", "sunken_treasure");
-        receive("swamp_plaice", "murky_waters", "root", "swamp_fisher");
+        receive("ray_swamp", "murky_waters", "root", "swamp_fisher");
         receive("withered_crucian", "root");
         var rod = new ItemStack(Items.FISHING_ROD);
         receive(rod.copy());

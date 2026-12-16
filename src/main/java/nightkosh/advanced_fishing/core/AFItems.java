@@ -97,9 +97,9 @@ public class AFItems {
                             .saturationModifier(2F)//16
                             .build())));
 
-    public static final DeferredHolder<Item, Item> COOKED_PLAICE =
-            ITEMS_REGISTER.register("cooked_plaice", () -> new Item(new Item.Properties()
-                    .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_plaice")))
+    public static final DeferredHolder<Item, Item> COOKED_RAY =
+            ITEMS_REGISTER.register("cooked_ray", () -> new Item(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_ray")))
                     .food(new FoodProperties.Builder()
                             .nutrition(7)
                             .saturationModifier(0.8F)//11.2

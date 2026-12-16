@@ -1,10 +1,10 @@
 {
   "type": "minecraft:campfire_cooking",
-  "group" : "cooked_plaice",
+  "group" : "cooked_ray",
   "category": "food",
-  "ingredient": "advanced_fishing:swamp_plaice",
+  "ingredient": "advanced_fishing:ray_swamp",
   "result": {
-    "id": "advanced_fishing:cooked_plaice",
+    "id": "advanced_fishing:cooked_ray",
     "count": 1
   },
   "experience": 0.35,

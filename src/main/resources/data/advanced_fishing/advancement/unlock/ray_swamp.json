@@ -6,7 +6,7 @@
         "items": [
           {
             "items": [
-              "advanced_fishing:swamp_plaice"
+              "advanced_fishing:ray_swamp"
             ]
           }
         ]
@@ -16,9 +16,9 @@
   "rewards": {
     "recipes": [
       "advanced_fishing:fish_to_lily_pad",
-      "advanced_fishing:campfire/cooked_swamp_plaice",
-      "advanced_fishing:smelting/cooked_swamp_plaice",
-      "advanced_fishing:smoking/cooked_swamp_plaice"
+      "advanced_fishing:campfire/cooked_ray_swamp",
+      "advanced_fishing:smelting/cooked_ray_swamp",
+      "advanced_fishing:smoking/cooked_ray_swamp"
     ]
   }
 }

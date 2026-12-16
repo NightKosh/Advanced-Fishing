@@ -18,7 +18,7 @@ public enum EnumFishType {
 
     RUFFE("ruffe", 2),
     MUD_TUNA("mud_tuna", 2, Rarity.UNCOMMON),
-    SWAMP_PLAICE("swamp_plaice", 1, Rarity.RARE),
+    SWAMP_RAY("ray_swamp", 1, Rarity.RARE),
 
     PIRANHA("piranha", 2),
     SPARKLING_EEL("sparkling_eel", 2, Rarity.UNCOMMON),
