@@ -40,6 +40,13 @@ public final class AFGameTests {
         tests.put("cave_fishing", CaveFishingTests::run);
         tests.put("resources", ResourceIntegrityTests::run);
         tests.put("crab_pot_on_hopper", CrabPotTests::placeOnHopper);
+        tests.put("crab_pot_water", CrabPotTests::water);
+        tests.put("crab_pot_bait", CrabPotTests::bait);
+        tests.put("crab_pot_catch", CrabPotTests::catchAndJunk);
+        tests.put("crab_pot_storage", CrabPotTests::storage);
+        tests.put("crab_pot_save_load", CrabPotTests::saveLoad);
+        tests.put("crab_pot_menu", CrabPotTests::menu);
+        tests.put("crab_pot_biomes", CrabPotTests::biomes);
         tests.put("still_waters", StillWatersTests::run);
         tests.put("misfortune", MisfortuneTests::run);
         tests.put("false_bite", FalseBiteTests::run);

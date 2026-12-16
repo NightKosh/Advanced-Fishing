@@ -5,6 +5,7 @@ import net.minecraft.core.NonNullList;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.FluidTags;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.Container;
 import net.minecraft.world.ContainerHelper;
 import net.minecraft.world.entity.player.Inventory;
@@ -47,17 +48,21 @@ public class CrabPotBlockEntity extends BaseContainerBlockEntity {
     }
 
     public static void tick(Level level, BlockPos pos, BlockState state, CrabPotBlockEntity pot) {
-        if (level instanceof ServerLevel serverLevel &&
-                level.getGameTime() % 20 == 0 &&
-                pot.getItem(0).is(BAIT) &&
-                state.getValue(BlockStateProperties.WATERLOGGED)) {
-            pot.seconds++;
-            if (pot.seconds >= CATCH_SECONDS &&
-                    hasEnoughWater(level, pos)) {
-                pot.seconds = 0;
-                pot.tryCatch(serverLevel, pos);
+        if (level instanceof ServerLevel serverLevel) {
+            pot.tick(serverLevel, level.getGameTime(), level.getRandom());
+        }
+    }
+
+    public void tick(ServerLevel level, long gameTime, RandomSource random) {
+        if (gameTime % 20 == 0 &&
+                getItem(0).is(BAIT) &&
+                getBlockState().getValue(BlockStateProperties.WATERLOGGED)) {
+            seconds++;
+            if (seconds >= CATCH_SECONDS && hasEnoughWater(level, getBlockPos())) {
+                seconds = 0;
+                tryCatch(level, getBlockPos(), random);
             }
-            pot.setChanged();
+            setChanged();
         }
     }
 
@@ -78,8 +83,8 @@ public class CrabPotBlockEntity extends BaseContainerBlockEntity {
         return false;
     }
 
-    private void tryCatch(ServerLevel level, BlockPos pos) {
-        boolean junk = level.getRandom().nextInt(100) < JUNK_CHANCE_PERCENT;
+    private void tryCatch(ServerLevel level, BlockPos pos, RandomSource random) {
+        boolean junk = random.nextInt(100) < JUNK_CHANCE_PERCENT;
         var table = junk ?
                 AFTLootTables.CRAB_POT_JUNK :
                 CatchManager.getCrabPotTable(level.getBiome(pos));
