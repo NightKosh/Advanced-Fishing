@@ -40,6 +40,13 @@ public final class AFGameTests {
         tests.put("cave_fishing", CaveFishingTests::run);
         tests.put("resources", ResourceIntegrityTests::run);
         tests.put("nether_fortress_loot", NetherFortressLootTests::run);
+        tests.put("chum_bucket_uses", ChumTests::bucketUses);
+        tests.put("chum_water", ChumTests::water);
+        tests.put("chum_dry_and_lava", ChumTests::dryAndLava);
+        tests.put("chum_lifetime", ChumTests::lifetime);
+        tests.put("chum_bonus", ChumTests::bonus);
+        tests.put("chum_range", ChumTests::range);
+        tests.put("chum_advancement", ChumTests::advancement);
         tests.put("fishing_dynamite_water", FishingDynamiteTests::water);
         tests.put("fishing_dynamite_flowing_water", FishingDynamiteTests::flowingWater);
         tests.put("fishing_dynamite_lava", FishingDynamiteTests::lava);
