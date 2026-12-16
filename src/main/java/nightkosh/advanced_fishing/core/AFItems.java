@@ -57,6 +57,14 @@ public class AFItems {
     }
 
     // cooked fish
+    public static final DeferredHolder<Item, Item> COOKED_PUFFERFISH =
+            ITEMS_REGISTER.register("cooked_pufferfish", () -> new Item(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_pufferfish")))
+                    .food(new FoodProperties.Builder()
+                            .nutrition(4)
+                            .saturationModifier(0.8F)//6.4
+                            .build())));
+
     public static final DeferredHolder<Item, Item> COOKED_PIKE =
             ITEMS_REGISTER.register("cooked_pike", () -> new Item(new Item.Properties()
                     .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "cooked_pike")))
