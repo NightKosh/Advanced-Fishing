@@ -36,6 +36,7 @@ public class CatchManager implements ICatchManager {
     public static final CatchManager INSTANCE = new CatchManager();
     private static final int BASE_TREASURE_CHANCE = 3;
     private static final int BASE_WATER_JUNK_CHANCE = 20;
+    private static final int MAX_WATER_JUNK_CHANCE = 70;
     private static final int WATER_JUNK_REDUCTION_PER_LUCK = 5;
 
     private static final Map<Block, ICatch> CATCH = new HashMap<>();
@@ -146,7 +147,8 @@ public class CatchManager implements ICatchManager {
     public static List<ItemStack> getWaterCatch(LootParams.Builder lootBuilder, Level level, BlockPos pos, float luck, boolean withJunk) {
         int roll = level.getRandom().nextInt(100);
         int luckLevel = Math.round(luck);
-        int junkChance = BASE_WATER_JUNK_CHANCE - luckLevel * WATER_JUNK_REDUCTION_PER_LUCK;
+        int junkChance = Math.clamp(BASE_WATER_JUNK_CHANCE - luckLevel * WATER_JUNK_REDUCTION_PER_LUCK,
+                0, MAX_WATER_JUNK_CHANCE);
         int treasureChance = BASE_TREASURE_CHANCE + luckLevel;
 
         if (AFConfig.DEBUG_MODE.get()) {
