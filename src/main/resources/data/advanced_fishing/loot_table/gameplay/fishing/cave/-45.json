@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "name": "fishing_cave__45",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:salmon",
+          "weight": 100,
+          "quality": -12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:coal_crucian",
+          "weight": 60,
+          "quality": 0
+        },
+        {
+          "type": "minecraft:item",
+          "name": "advanced_fishing:charged_bullhead",
+          "weight": 26,
+          "quality": 7
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "advanced_fishing:gameplay/fishing/cave/-45_tier_4",
+          "weight": 14,
+          "quality": 5
+        }
+      ]
+    }
+  ]
+}

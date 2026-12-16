@@ -166,26 +166,14 @@ public class CatchManager implements ICatchManager {
             return getCatch(lootBuilder, level, AFTLootTables.FISHING_JUNK);
         } else if (roll < 100 - treasureChance) {
             List<ItemStack> list = new ArrayList<>();
-            if (isInCave(level, pos) && getChance(level.getRandom(), luck) >= 30) {
+            var biomeHolder = level.getBiome(pos);
+            if (isInDefaultCave(biomeHolder, pos.getY())) {
+                var caveTable = getCaveTable(pos.getY());
                 if (AFConfig.DEBUG_MODE.get()) {
-                    LOGGER.info("Fishing in cave at depth {}", pos.getY());
+                    LOGGER.info("Fishing at Y {} using {}", pos.getY(), caveTable);
                 }
-                if (pos.getY() < -30) {
-                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE__30));
-                } else if (pos.getY() < -10) {
-                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE__10));
-                } else if (pos.getY() < 15) {
-                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE_15));
-                } else if (pos.getY() < 30) {
-                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE_30));
-                } else if (pos.getY() < 50) {
-                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE_50));
-                } else {
-                    list.addAll(getCatch(lootBuilder, level, AFTLootTables.FISHING_CAVE));
-                }
+                list.addAll(getCatch(lootBuilder, level, caveTable));
             } else {
-                var biomeHolder = level.getBiome(pos);
-
                 if (AFConfig.DEBUG_MODE.get()) {
                     LOGGER.info("Fishing in " + getBiomeRes(biomeHolder));
                 }
@@ -221,9 +209,23 @@ public class CatchManager implements ICatchManager {
         }
     }
 
-    public static boolean isInCave(Level level, BlockPos pos) {
-        return level.getBiome(pos).is(BiomeTags.IS_CAVE) ||
-                (pos.getY() < 50 && !level.canSeeSkyFromBelowWater(pos));
+    public static boolean isInDefaultCave(Holder<Biome> biome, int y) {
+        return y <= 30 && !biome.is(BiomeTags.IS_CAVE);
+    }
+
+    public static Identifier getCaveTable(int y) {
+        if (y >= 15) {
+            return AFTLootTables.FISHING_CAVE_30;
+        } else if (y >= 0) {
+            return AFTLootTables.FISHING_CAVE_15;
+        } else if (y >= -15) {
+            return AFTLootTables.FISHING_CAVE_0;
+        } else if (y >= -30) {
+            return AFTLootTables.FISHING_CAVE__15;
+        } else if (y >= -45) {
+            return AFTLootTables.FISHING_CAVE__30;
+        }
+        return AFTLootTables.FISHING_CAVE__45;
     }
 
     public static List<ItemStack> getOceanCatch(LootParams.Builder lootBuilder, Level level, Holder<Biome> biomeHolder, float luck) {

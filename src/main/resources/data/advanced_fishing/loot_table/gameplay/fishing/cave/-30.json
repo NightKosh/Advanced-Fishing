@@ -7,33 +7,27 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "advanced_fishing:iron_bass",
-          "weight": 10
+          "name": "minecraft:salmon",
+          "weight": 100,
+          "quality": -12
         },
         {
           "type": "minecraft:item",
-          "name": "advanced_fishing:crystal_mullet",
-          "weight": 25
+          "name": "advanced_fishing:coal_crucian",
+          "weight": 60,
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "advanced_fishing:charged_bullhead",
-          "weight": 25
-        },
-        {
-          "type": "minecraft:item",
-          "name": "advanced_fishing:amethyst_catfish",
-          "weight": 15
+          "weight": 26,
+          "quality": 7
         },
         {
           "type": "minecraft:item",
           "name": "advanced_fishing:emerald_salmon",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
-          "name": "advanced_fishing:diamond_koi",
-          "weight": 5
+          "weight": 14,
+          "quality": 5
         }
       ]
     }

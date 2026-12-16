@@ -2,18 +2,18 @@
   "type": "minecraft:fishing",
   "pools": [
     {
-      "name": "fishing_cave_default",
+      "name": "fishing_cave__45_tier_4",
       "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "advanced_fishing:coal_crucian",
-          "weight": 50
+          "name": "advanced_fishing:emerald_salmon",
+          "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "advanced_fishing:copper_minnow",
-          "weight": 50
+          "name": "advanced_fishing:diamond_koi",
+          "weight": 1
         }
       ]
     }

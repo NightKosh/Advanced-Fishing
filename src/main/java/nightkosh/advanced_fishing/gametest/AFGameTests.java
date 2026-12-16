@@ -34,6 +34,7 @@ public final class AFGameTests {
     private static Map<String, Consumer<GameTestHelper>> testsMap() {
         var tests = new HashMap<>(RecipeGameTests.TESTS);
         tests.put("advancements", AdvancementTests::run);
+        tests.put("cave_fishing", CaveFishingTests::run);
         tests.put("resources", ResourceIntegrityTests::run);
         tests.put("crab_pot_on_hopper", CrabPotTests::placeOnHopper);
         tests.put("still_waters", StillWatersTests::run);

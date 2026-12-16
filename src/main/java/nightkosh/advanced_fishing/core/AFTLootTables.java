@@ -43,12 +43,12 @@ public class AFTLootTables {
 
     public static final Identifier FISHING_MUSHROOM = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/mushroom/fishing");
 
-    public static final Identifier FISHING_CAVE = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/default");
-    public static final Identifier FISHING_CAVE_50 = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/50");
     public static final Identifier FISHING_CAVE_30 = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/30");
     public static final Identifier FISHING_CAVE_15 = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/15");
-    public static final Identifier FISHING_CAVE__10 = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/-10");
+    public static final Identifier FISHING_CAVE_0 = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/0");
+    public static final Identifier FISHING_CAVE__15 = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/-15");
     public static final Identifier FISHING_CAVE__30 = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/-30");
+    public static final Identifier FISHING_CAVE__45 = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/cave/-45");
 
     public static final Identifier FISHING_LAVA = fromNamespaceAndPath(ModInfo.ID, "gameplay/fishing/lava/fishing");
 

@@ -7,18 +7,27 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "minecraft:cod",
+          "weight": 100,
+          "quality": -12
+        },
+        {
+          "type": "minecraft:item",
           "name": "advanced_fishing:coal_crucian",
-          "weight": 25
+          "weight": 60,
+          "quality": 0
         },
         {
           "type": "minecraft:item",
           "name": "advanced_fishing:copper_minnow",
-          "weight": 25
+          "weight": 26,
+          "quality": 7
         },
         {
           "type": "minecraft:item",
           "name": "advanced_fishing:iron_bass",
-          "weight": 40
+          "weight": 14,
+          "quality": 5
         }
       ]
     }
