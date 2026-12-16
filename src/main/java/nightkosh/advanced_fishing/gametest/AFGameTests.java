@@ -12,6 +12,7 @@ import net.neoforged.neoforge.event.RegisterGameTestsEvent;
 import net.neoforged.neoforge.registries.RegisterEvent;
 import nightkosh.advanced_fishing.api.ModInfo;
 
+import nightkosh.advanced_fishing.gametest.enchantments.MisfortuneTests;
 import nightkosh.advanced_fishing.gametest.enchantments.StillWatersTests;
 import nightkosh.advanced_fishing.gametest.recipes.RecipeGameTests;
 
@@ -35,6 +36,7 @@ public final class AFGameTests {
         tests.put("advancements", AdvancementTests::run);
         tests.put("resources", ResourceIntegrityTests::run);
         tests.put("still_waters", StillWatersTests::run);
+        tests.put("misfortune", MisfortuneTests::run);
         return Map.copyOf(tests);
     }
 

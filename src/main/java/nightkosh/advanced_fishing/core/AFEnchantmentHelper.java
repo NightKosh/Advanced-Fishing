@@ -78,8 +78,11 @@ public class AFEnchantmentHelper {
     }
 
     public static int getLuckBonus(ServerLevel level, ItemStack fishingPole, Player player) {
-        return EnchantmentHelper.getFishingLuckBonus(level, fishingPole, player) -
-                getLevel(getEnchantmentHolder(level, AFEnchantments.CURSE_OF_MISFORTUNE_OF_THE_SEA), fishingPole) * 10;
+        // Preserve negative totals that vanilla's getFishingLuckBonus clamps to zero.
+        var luck = new MutableFloat(0);
+        EnchantmentHelper.runIterationOnItem(fishingPole, (enchantment, rank) ->
+                enchantment.value().modifyFishingLuckBonus(level, rank, fishingPole, player, luck));
+        return luck.intValue();
     }
 
     public static boolean isEnchanted(Level level, ResourceKey<Enchantment> key, ItemStack item) {

@@ -5,6 +5,20 @@
   "description": {
     "translate": "enchantment.advanced_fishing.curse_of_misfortune_of_the_sea"
   },
+  "effects": {
+    "minecraft:fishing_luck_bonus": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": -10.0,
+            "per_level_above_first": -10.0
+          }
+        }
+      }
+    ]
+  },
   "min_cost": {
     "base": 5,
     "per_level_above_first": 9
