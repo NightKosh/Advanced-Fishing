@@ -12,11 +12,5 @@ runs/**
 #api
 
 # Package Files #
-*.jar
 *.war
 *.ear
-
-!runs/
-!runs/gameTestServer/
-!runs/gameTestServer/gameteststructures/
-!runs/gameTestServer/gameteststructures/empty.snbt
